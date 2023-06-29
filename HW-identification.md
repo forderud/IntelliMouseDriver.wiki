@@ -18,6 +18,6 @@ Device #1:
 Interpretation:
 * `USB`: Universal Serial Bus device type (can also be `HID`, `PCI` or `SWD`)
 * `VID_046D`: Vendor [Logitech inc.](https://devicehunt.com/view/type/usb/vendor/046D)
-* `PID_0826`: Product HD Webcam C525
+* `PID_0826`: Product [HD Webcam C525](https://devicehunt.com/view/type/usb/vendor/046D/device/0826)
 * `MI_00`: Multiple Interface index (to separate speaker vs. camera function)
 * `\<serial>`: [Instance ID](https://learn.microsoft.com/en-us/windows-hardware/drivers/install/instance-ids) to distinguish devices of the same type
