@@ -1,5 +1,3 @@
-## Driver development
-
 ### Prerequisites
 * Install [Visual Studio](https://visualstudio.microsoft.com/).
 * Install [Windows Driver Kit (WDK)](https://learn.microsoft.com/en-us/windows-hardware/drivers/download-the-wdk).
