@@ -34,5 +34,4 @@ Driver installation:
 ![image](https://github.com/forderud/IntelliMouse/assets/2671400/531f11ea-5d53-4b04-8161-2a4cba76c652)
 
 ### Driver uninstallation:
-* Either uninstall the driver from "Device Manager",
-* or run `PNPUTIL /delete-driver firefly.inf /uninstall` from an admin command-prompt.
+* Run `INSTALL.bat` from an admin command-prompt. It's also possible to uninstall the driver manually from "Device Manager".
