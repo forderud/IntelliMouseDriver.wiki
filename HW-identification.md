@@ -25,7 +25,7 @@ Interpretation:
 * `\<serial>`: [Instance ID](https://learn.microsoft.com/en-us/windows-hardware/drivers/install/instance-ids) to distinguish devices of the same type
 
 ### HWID model
-Attempt to model HWID in C++:
+Attempt to model HWID in code:
 ```
 enum class Category : uint8_t {Unknown, PCI, USB, HID, SWD};
 
