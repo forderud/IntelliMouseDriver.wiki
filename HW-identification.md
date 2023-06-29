@@ -1,6 +1,8 @@
-Example of multiple USB devices of the same type (Logitech HD Webcam C525):
+[Device tree](https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/device-tree) view of multiple USB devices of the same type (Logitech HD Webcam C525):
 
 ![image](https://github.com/forderud/IntelliMouse/assets/2671400/9eb17020-1d13-4302-b567-04193655a40c)
+
+The "USB Composite Device" represents the physical Webcam device, whereas the child devices are virtual devices for the individual functions offered.
 
 ### Corresponding device identifiers
 Device #1:
