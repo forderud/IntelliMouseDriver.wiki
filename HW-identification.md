@@ -33,7 +33,7 @@ struct DevID {
   Type type = Unknown
   uint16_t Vendor = 0;
   uint16_t Product = 0;
-  uint16_t Interface = 0;
+  uint8_t  Interface = 0;
   wstring  Instance;
 };
 ```
