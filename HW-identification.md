@@ -1,0 +1,17 @@
+Example of multiple USB devices of the same type:
+
+![image](https://github.com/forderud/IntelliMouse/assets/2671400/9eb17020-1d13-4302-b567-04193655a40c)
+
+Corresponding device identifiers:
+
+Device #1:
+* Composite dev: `USB\VID_046D&PID_0826\9DC49FA0`
+  - Speaker: `USB\VID_046D&PID_0826&MI_00\6&1AC65CD4&0&0000`
+    * Mic: `SWD\MMDEVAPI\{0.0.1.00000000}.{0F5AE081-BE5E-4B63-8153-1F0B0729AD1E}`
+  - WebCam: `USB\VID_046D&PID_0826&MI_02\6&1AC65CD4&0&0002`
+
+Device #1:
+* Composite dev: `USB\VID_046D&PID_0826\03857B50`
+  - Speaker: `USB\VID_046D&PID_0826&MI_00\6&D2A3B0F&0&0000`
+    * Mic: `SWD\MMDEVAPI\{0.0.1.00000000}.{9F1F4B71-D3A6-492B-B152-C579479BEB04}`
+  - WebCam: `USB\VID_046D&PID_0826&MI_02\6&D2A3B0F&0&0002`
