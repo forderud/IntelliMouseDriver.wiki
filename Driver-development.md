@@ -16,7 +16,7 @@ Steps to configure the *target* computer for driver testing:
 * Reconnect to the target computer using WinDbg.
 * Break execution and send the following command to enable display of debug messages: `kd>ed nt!Kd_DEFAULT_Mask 0xff`.
 
-### Driver testing
+### Driver installation
 Driver installation:
 * Open "Device Manager".
 * Switch to "Devices by connection" view.
@@ -32,6 +32,6 @@ Driver installation:
 
 ![image](https://github.com/forderud/IntelliMouse/assets/2671400/531f11ea-5d53-4b04-8161-2a4cba76c652)
 
-Driver uninstallation:
+### Driver uninstallation:
 * Either uninstall the driver from "Device Manager",
 * or run `PNPUTIL /delete-driver firefly.inf /uninstall` from an admin command-prompt.
