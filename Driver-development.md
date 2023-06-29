@@ -1,8 +1,10 @@
 ## Driver development
-Prerequisite: Built the driver, so that you already have `firefly.sys` and `firefly.inf` available.
 
-Relevant documentation:
-* [Windows Driver Kit (WDK)](https://learn.microsoft.com/en-us/windows-hardware/drivers/download-the-wdk) installation.
+### Prerequisites
+* Install [Windows Driver Kit (WDK)](https://learn.microsoft.com/en-us/windows-hardware/drivers/download-the-wdk).
+* Built the driver, so that you already have `firefly.sys` and `firefly.inf` available.
+
+Drivers should be **tested on a _separate_ computer**, since malfunctioning drivers might crash the system. Driver debugging furthermore require running the debugger on a separate computer, since breaking execution will freeze the tested computer.
 
 ### Target computer configuration
 Steps to configure the *target* computer for driver testing:
