@@ -27,7 +27,7 @@ Interpretation:
 ### HWID model
 Attempt to model HWID in C++:
 ```
-enum class Category {Unknown, PCI, USB, HID, SWD};
+enum class Category : uint8_t {Unknown, PCI, USB, HID, SWD};
 
 struct HWID {
   Category cat = Unknown
