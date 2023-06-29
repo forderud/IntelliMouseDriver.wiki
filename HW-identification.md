@@ -24,10 +24,10 @@ Interpretation:
 * `MI_00`: Multiple Interface index (to separate speaker vs. camera function)
 * `\<serial>`: [Instance ID](https://learn.microsoft.com/en-us/windows-hardware/drivers/install/instance-ids) to distinguish devices of the same type
 
-### Device identification model
-Attempt to model device identification in code:
+### HWID model
+Attempt to model HWID in C++:
 ```
-enum Type {Unknown, PCI, USB, HID, SWD};
+enum class Type {Unknown, PCI, USB, HID, SWD};
 
 struct DevID {
   Type type = Unknown
