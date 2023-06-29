@@ -27,10 +27,10 @@ Interpretation:
 ### HWID model
 Attempt to model HWID in C++:
 ```
-enum class Type {Unknown, PCI, USB, HID, SWD};
+enum class Category {Unknown, PCI, USB, HID, SWD};
 
-struct DevID {
-  Type type = Unknown
+struct HWID {
+  Category cat = Unknown
   uint16_t Vendor = 0;
   uint16_t Product = 0;
   uint8_t  Interface = 0; // TODO: Remove if there's no need for distinguishing on interface level
