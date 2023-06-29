@@ -1,4 +1,4 @@
-[Device tree](https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/device-tree) view of multiple USB devices of the same type (Logitech HD Webcam C525):
+Device tree view of multiple USB devices of the same type (Logitech HD Webcam C525):
 
 ![image](https://github.com/forderud/IntelliMouse/assets/2671400/9eb17020-1d13-4302-b567-04193655a40c)
 
@@ -23,3 +23,7 @@ Interpretation:
 * `PID_0826`: Product [HD Webcam C525](https://devicehunt.com/view/type/usb/vendor/046D/device/0826)
 * `MI_00`: Multiple Interface index (to separate speaker vs. camera function)
 * `\<serial>`: [Instance ID](https://learn.microsoft.com/en-us/windows-hardware/drivers/install/instance-ids) to distinguish devices of the same type
+
+### Links
+* [Device tree](https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/device-tree)
+* [HIDClass Hardware IDs for Top-Level Collections](https://learn.microsoft.com/en-us/windows-hardware/drivers/hid/hidclass-hardware-ids-for-top-level-collections) documents the `HID\Vid_v(4)&Pid_d(4)&MI_z(2)&Colb(2)` format.
