@@ -18,20 +18,10 @@ Steps to configure the *target* computer for driver testing:
 * Break execution and send the following command to enable display of debug messages: `kd>ed nt!Kd_DEFAULT_Mask 0xff`.
 
 ### Driver installation
-Driver installation:
-* Open "Device Manager".
-* Switch to "Devices by connection" view.
-* Navigate to the "HID-compliant vendor-defined device" with `HID\VID_045E&PID_082A&MI_01&Col05` hardware ID.
-![image](https://github.com/forderud/IntelliMouse/assets/2671400/7421aee0-5b64-4251-938f-c4e88c85e1b7)
-* Right-click on the relevant device, and select "Update driver".
-* Click on "Browse my computer for drivers".
-* Click on "Let me pick from a list...".
-* Click on "Have Disk..." and select `firefly.inf` in the file system:
-
-![image](https://github.com/forderud/IntelliMouse/assets/2671400/22620028-526e-4c97-a372-8ed94543c206)
-* Click on "Install this driver software anyway" when being warned about the publisher:
-
+* Run `INSTALL.bat` from an admin command-prompt. Click on "Install this driver software anyway" when being warned about the publisher:
 ![image](https://github.com/forderud/IntelliMouse/assets/2671400/531f11ea-5d53-4b04-8161-2a4cba76c652)
+* It's also possible to install the driver manually from "Device Manager" by navigating to the "HID-compliant vendor-defined device" with `HID\VID_045E&PID_082A&MI_01&Col05` hardware ID. Right-click on the relevant device, and select "Update driver". Click on "Browse my computer for drivers". Click on "Let me pick from a list...". Click on "Have Disk..." and select firefly.inf in the file system.
 
 ### Driver uninstallation:
-* Run `INSTALL.bat` from an admin command-prompt. It's also possible to uninstall the driver manually from "Device Manager".
+* Run `INSTALL.bat` from an admin command-prompt.
+* It's also possible to uninstall the driver manually from "Device Manager".
