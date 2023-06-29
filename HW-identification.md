@@ -24,6 +24,20 @@ Interpretation:
 * `MI_00`: Multiple Interface index (to separate speaker vs. camera function)
 * `\<serial>`: [Instance ID](https://learn.microsoft.com/en-us/windows-hardware/drivers/install/instance-ids) to distinguish devices of the same type
 
+### Device identification model
+Attempt to model device identification in code:
+```
+enum Type {Unknown, PCI, USB, HID, SWD};
+
+struct DevID {
+  Type type = Unknown
+  uint16_t Vendor = 0;
+  uint16_t Product = 0;
+  uint16_t Interface = 0;
+  wstring  Instance;
+};
+```
+
 ### Links
 * PnP [Device Tree](https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/device-tree) - can be viewed in "Device Manager" by switching to "Devices by connectivity" view.
 * [Standard USB identifiers](https://learn.microsoft.com/en-us/windows-hardware/drivers/install/standard-usb-identifiers) documents the `USB\VID_v(4)&PID_d(4)&MI_z(2)` identifier.
