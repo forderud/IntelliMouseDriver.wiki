@@ -25,6 +25,6 @@ Interpretation:
 * `\<serial>`: [Instance ID](https://learn.microsoft.com/en-us/windows-hardware/drivers/install/instance-ids) to distinguish devices of the same type
 
 ### Links
-* [Device tree](https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/device-tree)
+* PnP [Device tree](https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/device-tree)
 * [Standard USB identifiers](https://learn.microsoft.com/en-us/windows-hardware/drivers/install/standard-usb-identifiers) documents the `USB\VID_v(4)&PID_d(4)&MI_z(2)` identifier.
 * [HIDClass Hardware IDs for Top-Level Collections](https://learn.microsoft.com/en-us/windows-hardware/drivers/hid/hidclass-hardware-ids-for-top-level-collections) documents the `HID\Vid_v(4)&Pid_d(4)&MI_z(2)&Colb(2)` format.
