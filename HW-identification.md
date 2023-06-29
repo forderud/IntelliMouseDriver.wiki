@@ -1,9 +1,8 @@
-Example of multiple USB devices of the same type:
+Example of multiple USB devices of the same type (Logitech HD Webcam C525):
 
 ![image](https://github.com/forderud/IntelliMouse/assets/2671400/9eb17020-1d13-4302-b567-04193655a40c)
 
-Corresponding device identifiers:
-
+### Corresponding device identifiers
 Device #1:
 * Composite dev: `USB\VID_046D&PID_0826\9DC49FA0`
   - Speaker: `USB\VID_046D&PID_0826&MI_00\6&1AC65CD4&0&0000`
@@ -15,3 +14,12 @@ Device #1:
   - Speaker: `USB\VID_046D&PID_0826&MI_00\6&D2A3B0F&0&0000`
     * Mic: `SWD\MMDEVAPI\{0.0.1.00000000}.{9F1F4B71-D3A6-492B-B152-C579479BEB04}`
   - WebCam: `USB\VID_046D&PID_0826&MI_02\6&D2A3B0F&0&0002`
+
+Interpretation:
+* `USB`: Universal Serial Bus device type
+* `VID_046D`: Vendor [Logitech inc.](https://devicehunt.com/view/type/usb/vendor/046D)
+* `PID_0826`: Product HD Webcam C525
+* `MI_00`: Multiple Interface index (to separate speaker vs. camera function)
+
+* 
+* 
