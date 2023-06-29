@@ -1,3 +1,4 @@
+### HID protocol description
 Steps to update the tail-light:
 * Connect to mouse HID device with `Usage=0212` and `UsagePage=FF07`.
 * Send a *feature report* with the following header:
