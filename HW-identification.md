@@ -31,10 +31,10 @@ enum class Category : uint8_t {Unknown, PCI, USB, HID, SWD};
 
 struct HWID {
   Category cat = Unknown
-  uint16_t Vendor = 0;
-  uint16_t Product = 0;
+  uint16_t Vendor = 0;  // prefixed by "VID_" to form a string
+  uint16_t Product = 0; // prefixed by "PID_" to form a string
   uint8_t  Interface = 0; // TODO: Remove if there's no need to distinguish on interface level
-  wstring  Instance; // TODO: Consider splitting by "&" to make it numeric
+  uint32_t Instance[4]; // joined by "&" to form a string
 };
 ```
 
