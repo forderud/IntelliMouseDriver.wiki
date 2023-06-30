@@ -29,3 +29,19 @@ Steps to configure the *target* computer for driver testing:
 ### Driver uninstallation:
 * Run `INSTALL.bat` from an admin command-prompt.
 * It's also possible to uninstall the driver manually from "Device Manager".
+
+### Driver testing
+Example output when running the WMI test script:
+```
+>powershell -file IntelliMouse.ps1
+IntelliMouse device:
+  InstanceName: HID\VID_045E&PID_082A&MI_01&Col05\7&181f730b&0&0004_0
+  Active: True
+  Color: 000000
+  Changing color to ff0000
+Storing changes...
+
+Active InstanceName                                          TailLight PSComputerName
+------ ------------                                          --------- --------------
+  True HID\VID_045E&PID_082A&MI_01&Col05\7&181f730b&0&0004_0  16711680
+```
