@@ -10,4 +10,4 @@ This project demonstrates how to develop a filter driver with a [WMI provider](h
 | Problem | Suggested solution |
 |---------|--------------------|
 |Device does not show up in "Device Manager" | Write a **bus driver** for discovery of the device |
-|Device does not expose sufficient diagnostics parameters | Either extend the existing driver or write a new **filter driver** that exposes the diagnotics parameters through WMI.|
+|Device does not expose sufficient diagnostics parameters | Either extend the existing driver or write a new **filter driver** to expose the diagnostics parameters through WMI.|
