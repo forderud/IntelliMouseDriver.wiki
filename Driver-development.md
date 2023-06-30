@@ -40,8 +40,4 @@ IntelliMouse device:
   Color: 0
   Changing color to ff0000
 Storing changes...
-
-Active InstanceName                                          TailLight PSComputerName
------- ------------                                          --------- --------------
-  True HID\VID_045E&PID_082A&MI_01&Col05\7&181f730b&0&0004_0  16711680
 ```
