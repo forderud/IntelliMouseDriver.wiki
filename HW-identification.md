@@ -1,4 +1,4 @@
-Windows uses [Device instance ID](https://learn.microsoft.com/en-us/windows-hardware/drivers/install/device-instance-ids) strings to identify individual HW devices. Device instance IDs are expressed as text strings in the following format `<subsystem>\<device-ID>\<instance-ID>`.
+Windows uses [Device instance ID](https://learn.microsoft.com/en-us/windows-hardware/drivers/install/device-instance-ids) strings to identify individual HW devices. Device instance IDs are expressed as text strings in the following format `<subsystem>\`[`<device-ID>`](https://learn.microsoft.com/en-us/windows-hardware/drivers/install/device-ids)`\<`[`instance-ID`](https://learn.microsoft.com/en-us/windows-hardware/drivers/install/instance-ids)`>`.
 
 ## Logitech Webcam example
 Device tree view of multiple USB devices of the same type (Logitech HD Webcam C525):
