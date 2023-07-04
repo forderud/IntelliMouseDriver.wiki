@@ -7,7 +7,7 @@ Device tree view of multiple USB devices of the same type (Logitech HD Webcam C5
 
 The "USB Composite Device" represents the physical Webcam device, whereas the child devices are virtual devices for the individual functions offered.
 
-### Corresponding device identifiers
+### Corresponding device instance IDs
 Device #1:
 * Composite dev: `USB\VID_046D&PID_0826\9DC49FA0`
   - Speaker: `USB\VID_046D&PID_0826&MI_00\6&1AC65CD4&0&0000`
