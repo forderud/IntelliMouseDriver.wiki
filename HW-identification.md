@@ -27,20 +27,6 @@ Interpretation:
 * `MI_00`: Multiple Interface index (to separate speaker vs. camera function)
 * `\<serial>`: Instance ID to distinguish devices of the same type
 
-### HWID model
-Attempt to model HWID in code:
-```
-enum class Category : uint8_t {Unknown, PCI, USB, HID, SWD};
-
-struct HWID {
-  Category cat = Unknown
-  uint16_t Vendor = 0;  // prefixed by "VID_" to form a string
-  uint16_t Product = 0; // prefixed by "PID_" to form a string
-  uint8_t  Interface = 0; // TODO: Remove if there's no need to distinguish on interface level
-  uint32_t Instance[4]; // joined by "&" to form a string
-};
-```
-
 ### Links
 * PnP [Device Tree](https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/device-tree) - can be viewed in "Device Manager" by switching to "Devices by connectivity" view.
 * [Standard USB identifiers](https://learn.microsoft.com/en-us/windows-hardware/drivers/install/standard-usb-identifiers) documents the `USB\VID_v(4)&PID_d(4)&MI_z(2)` identifier.
