@@ -7,8 +7,8 @@ This project demonstrates how to develop a filter driver with a [WMI provider](h
 
 ### Common challenges with custom HW
 
-| Problem | Suggested solution |
-|---------|--------------------|
-|Device does not show up in "Device Manager" | Write a **[bus driver](https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/bus-drivers)** for discovery of the device. This will also ensure that the device gets a unique identifier that can be used for diagnostics. |
-|Device does not expose sufficient diagnostics parameters | Either extend the existing driver or write a new **[filter driver](https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/filter-drivers)** to expose the diagnostics parameters through WMI.|
-|         | Fallback: Write a user-space WMI provider (as COM server) for exposing the diagnostics parameters through WMI.|
+| Problem | Suggested solution | Example |
+|---------|--------------------|---------|
+|Device does not show up in "Device Manager" | Write a **[bus driver](https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/bus-drivers)** for discovery of the device. This will also ensure that the device gets a unique identifier that can be used for diagnostics. |      |
+|Device does not expose sufficient diagnostics parameters | Either extend the existing driver or write a new **[filter driver](https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/filter-drivers)** to expose the diagnostics parameters through WMI.|     |
+|         | Fallback: Write a user-space WMI provider (as COM server) for exposing the diagnostics parameters through WMI.|     |
