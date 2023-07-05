@@ -8,6 +8,8 @@ Drivers should be **tested on a _separate_ computer**, since malfunctioning driv
 The `firefly` driver will install itself on the top of the existing "HID-compliant vendor-defined device" driver for `HID\VID_045E&PID_082A&MI_01&Col05`:
 ![image](https://github.com/forderud/IntelliMouseDriver/assets/2671400/e9a4a3d6-35f9-4139-8cc6-d259f14fa85c)
 
+Microsoft [driver selection](https://learn.microsoft.com/nb-no/windows-hardware/drivers/install/step-2--a-driver-for-the-device-is-selected) documentation.
+
 ### Target computer configuration
 Steps to configure the *target* computer for driver testing:
 * Disable Secure Boot in UEFI/BIOS.
