@@ -20,7 +20,7 @@ Steps to configure the *target* computer for driver testing:
 * From the host computer, connect with the WinDbg over USB to the `KernelUSBConn` target.
 * Restart the target computer.
 * Reconnect to the target computer using WinDbg.
-* Break execution and send the following command to enable display of debug messages: `kd>ed nt!Kd_DEFAULT_Mask 0xff`.
+* Break execution and send the following command to enable display of debug messages: `kd> ed nt!Kd_DEFAULT_Mask 0xff`
 
 ### Driver installation
 * Run `INSTALL.bat` from an admin command-prompt. Click on "Install this driver software anyway" when being warned about the publisher:
