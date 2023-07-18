@@ -14,10 +14,10 @@ Microsoft [driver selection](https://learn.microsoft.com/nb-no/windows-hardware/
 Steps to configure the *target* computer for driver testing:
 * Disable Secure Boot in UEFI/BIOS.
 * Enable test-signed drivers: [`bcdedit /set testsigning on`](https://learn.microsoft.com/en-us/windows-hardware/drivers/install/the-testsigning-boot-configuration-option)
-* Configuration of [kernel-mode debugging over a USB 3.0 cable](https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/setting-up-a-usb-3-0-debug-cable-connection) with a USB 3 A/A crossover cable:
+* Either: Configuration of [KDNET network kernel debugging](https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/setting-up-a-network-debugging-connection-automatically) with a network cable if you have a supported NIC.
+* Or: Configuration of [kernel-mode debugging over a USB 3.0 cable](https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/setting-up-a-usb-3-0-debug-cable-connection) with a USB 3 A/A crossover cable:
   - `bcdedit /debug on`
   - `bcdedit /dbgsettings usb targetname:KernelUSBConn`
-* Configuration of [KDNET network kernel debugging](https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/setting-up-a-network-debugging-connection-automatically) with a network cable & supported NIC.
 * From the host computer, connect with the WinDbg over USB to the `KernelUSBConn` target.
 * Restart the target computer.
 * Reconnect to the target computer using WinDbg.
