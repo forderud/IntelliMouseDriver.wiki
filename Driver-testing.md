@@ -30,7 +30,7 @@ Steps to configure the *target* computer for driver testing:
 * It's also possible to install the driver manually from "Device Manager" by navigating to the "HID-compliant vendor-defined device" with `HID\VID_045E&PID_082A&MI_01&Col05` hardware ID. Right-click on the relevant device, and select "Update driver". Click on "Browse my computer for drivers". Click on "Let me pick from a list...". Click on "Have Disk..." and select TailLight.inf in the file system.
 
 ### Driver uninstallation:
-* Run `INSTALL.bat` from an admin command-prompt.
+* Run `UNINSTALL.bat` from an admin command-prompt.
 * It's also possible to uninstall the driver manually from "Device Manager".
 
 ### Driver testing
