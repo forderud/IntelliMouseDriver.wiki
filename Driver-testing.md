@@ -1,11 +1,11 @@
 ### Prerequisites
 * Install [Visual Studio](https://visualstudio.microsoft.com/).
 * Install [Windows Driver Kit (WDK)](https://learn.microsoft.com/en-us/windows-hardware/drivers/download-the-wdk).
-* Built the driver, so that you already have `firefly.sys` and `firefly.inf` available.
+* Built the driver, so that you already have `TailLight.sys` and `TailLight.inf` available.
 
 Drivers should be **tested on a _separate_ computer**, since malfunctioning drivers might crash the system. Driver debugging furthermore require running the debugger on a separate computer, since breaking execution will freeze the tested computer.
 
-The `firefly` driver will install itself on the top of the existing "HID-compliant vendor-defined device" driver for `HID\VID_045E&PID_082A&MI_01&Col05`:
+The `TailLight` driver will install itself on the top of the existing "HID-compliant vendor-defined device" driver for `HID\VID_045E&PID_082A&MI_01&Col05`:
 ![image](https://github.com/forderud/IntelliMouseDriver/assets/2671400/e9a4a3d6-35f9-4139-8cc6-d259f14fa85c)
 
 Microsoft [driver selection](https://learn.microsoft.com/nb-no/windows-hardware/drivers/install/step-2--a-driver-for-the-device-is-selected) documentation.
@@ -27,7 +27,7 @@ Steps to configure the *target* computer for driver testing:
 * Run `INSTALL.bat` from an admin command-prompt. Click on "Install this driver software anyway" when being warned about the publisher:
 
 ![image](https://github.com/forderud/IntelliMouse/assets/2671400/531f11ea-5d53-4b04-8161-2a4cba76c652)
-* It's also possible to install the driver manually from "Device Manager" by navigating to the "HID-compliant vendor-defined device" with `HID\VID_045E&PID_082A&MI_01&Col05` hardware ID. Right-click on the relevant device, and select "Update driver". Click on "Browse my computer for drivers". Click on "Let me pick from a list...". Click on "Have Disk..." and select firefly.inf in the file system.
+* It's also possible to install the driver manually from "Device Manager" by navigating to the "HID-compliant vendor-defined device" with `HID\VID_045E&PID_082A&MI_01&Col05` hardware ID. Right-click on the relevant device, and select "Update driver". Click on "Browse my computer for drivers". Click on "Let me pick from a list...". Click on "Have Disk..." and select TailLight.inf in the file system.
 
 ### Driver uninstallation:
 * Run `INSTALL.bat` from an admin command-prompt.
