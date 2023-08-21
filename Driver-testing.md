@@ -44,3 +44,14 @@ IntelliMouse device:
   Changing color to ff0000
 Storing changes...
 ```
+
+### Driver Verifier
+[Driver verifier](https://learn.microsoft.com/en-us/windows-hardware/drivers/devtest/driver-verifier) is an in-built Widows feature that monitors kernel-mode drivers to detect illegal function calls or actions that might corrupt the system. It can be enabled with the following commands:
+1. From an admin command prompt type `verifier.exe`.
+1. Select "Create standard settings".
+1. Select "Select driver names from a list".
+1. Select `taillight.sys` and click "Finish".
+1. Reboot to make the changes take effect.
+```
+verifier
+```
