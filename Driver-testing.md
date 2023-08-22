@@ -41,7 +41,7 @@ Steps to configure the *target* computer for driver testing:
 * Run `UNINSTALL.bat` from an admin command-prompt.
 * It's also possible to uninstall the driver manually from "Device Manager".
 
-### Driver testing
+### Driver testing (WMI provider)
 Example output when running the WMI test script:
 ```
 >powershell -file IntelliMouse.ps1
@@ -52,3 +52,5 @@ IntelliMouse device:
   Changing color to ff0000
 Storing changes...
 ```
+
+### Driver testing (safety control)
