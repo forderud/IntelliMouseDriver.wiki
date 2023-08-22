@@ -54,3 +54,8 @@ Storing changes...
 ```
 
 ### Driver testing (safety control)
+From the Microsoft Mouse & Keyboard Center, try to change the tail-light to `white`:
+![MouseKeyboardCenter](https://github.com/forderud/IntelliMouseDriver/assets/2671400/44a22e42-c732-451e-9982-4178bb35ce70)
+
+Observe that the tail-light instead becomes `red` and the following error is added to the Windows Event "System" log:
+![EventViewer](https://github.com/forderud/IntelliMouseDriver/assets/2671400/ba2bc6ce-e9be-43ec-a3ed-0570220fff86)
