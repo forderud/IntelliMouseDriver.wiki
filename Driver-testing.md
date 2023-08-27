@@ -10,11 +10,13 @@ The `TailLight` driver will install itself on the top of the existing "HID-compl
 
 Microsoft [driver selection](https://learn.microsoft.com/nb-no/windows-hardware/drivers/install/step-2--a-driver-for-the-device-is-selected) documentation.
 
-### Target computer configuration
-Steps to configure the *target* computer for driver testing:
+## Target computer configuration
+Steps to enable driver _loading_:
 * Disable Secure Boot in UEFI/BIOS.
 * Enable test-signed drivers: [`bcdedit /set testsigning on`](https://learn.microsoft.com/en-us/windows-hardware/drivers/install/the-testsigning-boot-configuration-option)
-* Optional: Enable kernel debugging: `bcdedit /debug on`
+
+### Steps to enable driver _debugging_ (optional)
+* Enable kernel debugging: `bcdedit /debug on`
 * Either: Configuration of [KDNET network kernel debugging](https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/setting-up-a-network-debugging-connection-automatically) with a network cable if you have a supported NIC.
 * Or: Configuration of [kernel-mode debugging over a USB 3.0 cable](https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/setting-up-a-usb-3-0-debug-cable-connection) with a [USB 3 A/A crossover cable](https://www.datapro.net/products/usb-3-0-super-speed-a-a-debugging-cable.html):
   - `bcdedit /dbgsettings usb targetname:KernelUSBConn`
@@ -23,7 +25,7 @@ Steps to configure the *target* computer for driver testing:
 * Reconnect to the target computer using WinDbg.
 * Break execution and send the following command to enable display of debug messages: `kd> ed nt!Kd_DEFAULT_Mask 0xff`
 
-### Driver Verifier
+### Driver Verifier (optional)
 [Driver verifier](https://learn.microsoft.com/en-us/windows-hardware/drivers/devtest/driver-verifier) is an in-built Widows feature that monitors kernel-mode drivers to detect illegal function calls or actions that might corrupt the system. It can be enabled with the following commands:
 1. Run `verifier.exe` from an admin command-prompt.
 1. Select "Create standard settings".
