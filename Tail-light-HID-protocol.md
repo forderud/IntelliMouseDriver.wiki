@@ -24,3 +24,5 @@ Steps:
 ![image](https://github.com/forderud/IntelliMouse/assets/2671400/e1b0991e-929f-4f2d-b7ca-c916936d5cdf)
 
 The feature report also contains a number of other non-zero bytes. I don't know if they carry a meaning or are just uninitialized memory.
+
+It's possible to filter the packages by entering e.g. `usbhid.setup.ReportType==3` as display filter in WireShark.
