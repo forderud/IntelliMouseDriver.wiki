@@ -12,6 +12,13 @@ FeatureReport[4] = green;
 FeatureReport[5] = blue;
 ```
 
+### Other package types
+Observed set feature-report packages of unknown type:
+* `{0x24, 0x82, 0x00, 0x00, L"D\VID_045E&PID_00F9&MI_01&COL01", 0x00..., 0x07}`
+* `{0x24, 0x89, 0x01, 0x03, 0xf7, 0x07, ..}`
+* `{0x24, 0x97, 0x00, 0x00, 0x08, ..}`
+* ...
+
 ## How to reverse-engineer the protocol
 It's possible to reverse-engineer the IntelliMouse USB HID protocol by installing [USBPcap](https://desowin.org/usbpcap/) and [Wireshark](https://www.wireshark.org/).
 
