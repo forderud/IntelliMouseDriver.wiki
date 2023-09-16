@@ -1,4 +1,5 @@
-### HID protocol description
+## HID protocol description
+### Tail-light update
 Steps to update the tail-light:
 * Connect to mouse HID device with `Usage=0212` and `UsagePage=FF07`.
 * Send a *feature report* with `ByteLength=73` with the following header:
@@ -11,7 +12,7 @@ FeatureReport[4] = green;
 FeatureReport[5] = blue;
 ```
 
-### How to reverse-engineer the protocol
+## How to reverse-engineer the protocol
 It's possible to reverse-engineer the IntelliMouse USB HID protocol by installing [USBPcap](https://desowin.org/usbpcap/) and [Wireshark](https://www.wireshark.org/).
 
 Steps:
