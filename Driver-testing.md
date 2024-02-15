@@ -44,7 +44,16 @@ Steps to enable driver _loading_:
 * It's also possible to uninstall the driver manually from "Device Manager".
 
 ### Driver testing (WMI provider)
-Example output when running the WMI test script:
+Example output when running the WMI test scripts:
+```
+>powershell -file MouseMirror.ps1
+IntelliMouse device:
+  InstanceName: HID\DLL06E5&Col01\5&6c30449&0&0000_0
+  Active: True
+Enabling mirroring of mouse movement...
+Storing changes...
+```
+
 ```
 >powershell -file TailLight.ps1
 IntelliMouse device:
