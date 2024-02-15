@@ -1,7 +1,7 @@
 ### Prerequisites
 * Install [Visual Studio](https://visualstudio.microsoft.com/).
 * Install [Windows Driver Kit (WDK)](https://learn.microsoft.com/en-us/windows-hardware/drivers/download-the-wdk).
-* Built the driver, so that you already have `TailLight.sys` and `TailLight.inf` available.
+* Built the driver, so that you already have `MouseMirror.sys`/`MouseMirror.inf` and `TailLight.sys`/`TailLight.inf` available.
 
 Drivers should be **tested on a _separate_ computer**, since malfunctioning drivers might crash the system. Driver debugging furthermore require running the debugger on a separate computer, since breaking execution will freeze the tested computer.
 
@@ -30,7 +30,7 @@ Steps to enable driver _loading_:
 1. Run `verifier.exe` from an admin command-prompt.
 1. Select "Create standard settings".
 1. Select "Select driver names from a list".
-1. Select `taillight.sys` and click "Finish".
+1. Select `MouseMirror.sys` and/or `taillight.sys` and click "Finish".
 1. Reboot to make the changes take effect.
 
 ### Driver installation
