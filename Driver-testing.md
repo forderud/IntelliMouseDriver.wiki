@@ -48,9 +48,10 @@ Example output when running the WMI test scripts:
 ```
 >powershell -file MouseMirror.ps1
 IntelliMouse device:
-  InstanceName: HID\DLL06E5&Col01\5&6c30449&0&0000_0
+  InstanceName: HID\VID_045E&PID_082A&MI_00&Col01\7&bb7cab7&0&0000_0
   Active: True
-Enabling mirroring of mouse movement...
+  Flipping: LeftRight=False, UpDown=False
+Enabling flipping of mouse movement...
 Storing changes...
 ```
 
