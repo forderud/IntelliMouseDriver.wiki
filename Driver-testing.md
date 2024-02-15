@@ -46,7 +46,7 @@ Steps to enable driver _loading_:
 ### Driver testing (WMI provider)
 Example output when running the WMI test script:
 ```
->powershell -file IntelliMouse.ps1
+>powershell -file TailLight.ps1
 IntelliMouse device:
   InstanceName: HID\VID_045E&PID_082A&MI_01&Col05\7&181f730b&0&0004_0
   Active: True
