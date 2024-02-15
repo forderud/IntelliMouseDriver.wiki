@@ -34,13 +34,13 @@ Steps to enable driver _loading_:
 1. Reboot to make the changes take effect.
 
 ### Driver installation
-* Run `INSTALL.bat` from an admin command-prompt. Click on "Install this driver software anyway" when being warned about the publisher:
+* Run `INSTALL_*.bat` from an admin command-prompt. Click on "Install this driver software anyway" when being warned about the publisher:
 
 ![image](https://github.com/forderud/IntelliMouse/assets/2671400/531f11ea-5d53-4b04-8161-2a4cba76c652)
-* It's also possible to install the driver manually from "Device Manager" by navigating to the "HID-compliant vendor-defined device" with `HID\VID_045E&PID_082A&MI_01&Col05` hardware ID. Right-click on the relevant device, and select "Update driver". Click on "Browse my computer for drivers". Click on "Let me pick from a list...". Click on "Have Disk..." and select TailLight.inf in the file system.
+* It's also possible to install the driver manually from "Device Manager" by navigating to the "HID-compliant vendor-defined device" with `HID\VID_045E&PID_082A&MI_01&Col05` hardware ID. Right-click on the relevant device, and select "Update driver". Click on "Browse my computer for drivers". Click on "Let me pick from a list...". Click on "Have Disk..." and select MouseMirror.inf or TailLight.inf in the file system.
 
 ### Driver uninstallation:
-* Run `UNINSTALL.bat` from an admin command-prompt.
+* Run `UNINSTALL_*.bat` from an admin command-prompt.
 * It's also possible to uninstall the driver manually from "Device Manager".
 
 ### Driver testing (WMI provider)
