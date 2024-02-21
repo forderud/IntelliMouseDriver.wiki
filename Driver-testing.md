@@ -34,8 +34,7 @@ Steps to enable driver _loading_:
 1. Reboot to make the changes take effect.
 
 ### Driver installation
-* Complete the certificate installation steps in `INSTALL_*.bat` to prepare the computer for driver installation.
-* Run `INSTALL_*.bat` from an admin command-prompt to install the driver.
+* Run `INSTALL_*.bat` from an admin command-prompt to install the driver with associated certificate.
 
 ### Driver uninstallation:
 * Run `UNINSTALL_*.bat` from an admin command-prompt.
