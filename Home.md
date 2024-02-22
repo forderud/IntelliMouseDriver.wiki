@@ -11,6 +11,7 @@ Some benefits:
 * Drivers **implement power management** and ensure that that devices are powered on and off in the correct order. They also ensure that devices continues to function as before when resuming from sleep.
 * Drivers can provide **HW abstraction** so that user-space applications don't need to deal with HW internal details (e.g. Direct3D/DXGI, Win32_Battery interface and similar).
 * Drivers are used to **upload new firmware** to devices.
+* Drivers can expose **HW diagnostics and self-test** capabilities through WMI interfaces.
 * Drivers can **work around HW bugs and limitations** so that user-space applications don't need to deal with them (e.g. thermal throttling of CPU/GPU).
 
 ### Common challenges with custom HW
