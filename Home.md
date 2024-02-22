@@ -5,6 +5,14 @@ This project demonstrates how to develop a filter driver with a [WMI provider](h
 * [[HW identification|HW-identification]]
 * [[Tail-light HID protocol|Tail-light-HID-protocol]]
 
+## Why develop drivers?
+Some benefits:
+* Drivers **discover connected devices** and expose them to the operating system and user-space applications.
+* Drivers **implement power management** and ensure that that devices are powered on and off in the correct order. They also ensure that devices continues to function as before when resuming from sleep.
+* Drivers can provide **HW abstraction** so that user-space applications don't need to deal with HW internal details (e.g. Direct3D/DXGI, Win32_Battery interface and similar).
+* Drivers are used to **upload new firmware** to devices.
+* Drivers can **work around HW bugs and limitations** so that user-space applications don't need to deal with them (e.g. thermal throttling of CPU/GPU).
+
 ### Common challenges with custom HW
 
 | Problem | Suggested solution | Example |
