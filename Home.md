@@ -14,9 +14,9 @@ Some benefits:
 * Drivers can expose **HW diagnostics and self-test** capabilities through WMI interfaces.
 * Drivers can **work around HW bugs and limitations** so that user-space applications don't need to deal with them (e.g. thermal throttling of CPU/GPU).
 
-Windows includes generic drivers for many [system-defined device classes](https://learn.microsoft.com/en-us/windows-hardware/drivers/install/system-defined-device-setup-classes-available-to-vendors), like USB controllers, batteries, mouse/keyboard, disk, network adapters, monitors and more. Vendors often don't need to develop drivers for HW devices compatible with one of the system-defined classes.
+Windows includes generic drivers for many [system-defined device classes](https://learn.microsoft.com/en-us/windows-hardware/drivers/install/system-defined-device-setup-classes-available-to-vendors), like USB controllers, batteries, mouse/keyboard, disk, network adapters, monitors and more. Vendors often don't need to develop drivers for HW devices compatible with one of the system-defined device classes.
 
-Vendors still **need to develop custom drivers for custom HW** devices that doesn't fit into the standard device classes, or if they want to expose additional functionality. Windows Update is typically used to distribute these drivers to end-users, but they can also be installed manually.
+Vendors still **need to develop custom drivers for custom HW** devices that doesn't fit into the system-defined device classes, or if they want to expose additional functionality. Windows Update is typically used to distribute these drivers to end-users, but they can also be installed manually.
 
 ### Common challenges with custom HW
 
