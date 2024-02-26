@@ -5,8 +5,8 @@
 
 Drivers should be **tested on a _separate_ computer**, since malfunctioning drivers might crash the system. Driver debugging furthermore require running the debugger on a separate computer, since breaking execution will freeze the tested computer.
 
-The `MouseMirror` driver will install itself on top of the existing "Microsoft Pro Intellimouse ..." device with HWID `HID\VID_045E&PID_082A&MI_00&Col01` (can be modified to fit other mouse models). The `TailLight` driver will install itself on top of the existing "HID-compliant vendor-defined device" device with HWID `HID\VID_045E&PID_082A&MI_01&Col05`:
-![image](https://github.com/forderud/IntelliMouseDriver/assets/2671400/05c61a61-cb95-4eca-835e-31d4e59849f6)
+The `MouseMirror` driver will install itself on top of the existing "Microsoft Pro Intellimouse ..." device with HWID `HID\VID_045E&PID_082A&MI_00&Col01` (can be modified to fit other mouse models). The `TailLight` driver will install itself on top of the existing "HID-compliant vendor-defined device" device with HWID `HID\VID_045E&PID_082A&MI_01&Col05`:  
+![image](https://github.com/forderud/IntelliMouseDriver/assets/2671400/94c909a3-98f8-4910-8627-7b10ffe5bece)
 
 The device tree looks like this after installing both drivers:  
 ![image](https://github.com/forderud/IntelliMouseDriver/assets/2671400/addc8e0b-66d1-49e0-b76f-d188478ee51a)
