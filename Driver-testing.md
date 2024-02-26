@@ -66,4 +66,5 @@ From the Microsoft Mouse & Keyboard Center, try to change the tail-light to `whi
 
 Observe that the tail-light instead becomes `red` and the following error is added to the Windows Event "System" log:
 ![EventViewer](https://github.com/forderud/IntelliMouseDriver/assets/2671400/ba2bc6ce-e9be-43ec-a3ed-0570220fff86)
-![IMG_8405](https://github.com/forderud/IntelliMouseDriver/assets/2671400/9800fc7c-7568-4def-a711-ea23745fa747)
+![image](https://github.com/forderud/IntelliMouseDriver/assets/2671400/63c1c562-5e48-4b7d-9a18-4c3b96e3c444)
+
