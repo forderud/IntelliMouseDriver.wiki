@@ -44,7 +44,10 @@ Steps to enable driver _loading_:
 * Run `UNINSTALL_*.bat` from an admin command-prompt.
 * It's also possible to uninstall the driver manually from "Device Manager".
 
-### Driver testing (WMI provider)
+### Driver testing (VirtualMouse)
+Start `MouseMove.exe` and use the keyboard arrow keys request the virtual mouse device to generate mouse cursor move events.
+
+### Driver testing (WMI providers)
 Example output when running the WMI test scripts:
 ```
 >powershell -file MouseMirror.ps1
