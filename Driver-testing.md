@@ -45,7 +45,7 @@ Steps to enable driver _loading_:
 * It's also possible to uninstall the driver manually from "Device Manager".
 
 ### Driver testing (VirtualMouse)
-Start `MouseMove.exe` and use the keyboard arrow keys request the virtual mouse device to generate mouse cursor move events.
+Start `MouseMove.exe` and use the keyboard arrow keys to request the virtual mouse device to generate mouse cursor move events.
 
 ### Driver testing (WMI providers)
 Example output when running the WMI test scripts:
