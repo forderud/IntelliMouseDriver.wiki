@@ -12,7 +12,7 @@ Device tree _before_ installing the drivers:
 
 Device tree _after_ installing the drivers:  
 ![image](https://github.com/forderud/IntelliMouseDriver/assets/2671400/b77e7a32-a326-48ea-b39f-b9689e214e07)
-![image](https://github.com/forderud/IntelliMouseDriver/assets/2671400/1e2af582-acf2-44ff-8d95-d08856c203b3)
+![image](https://github.com/forderud/IntelliMouseDriver/assets/2671400/1db2a370-4bfb-404f-95c3-07ee69a0d87d)
 
 ## Target computer configuration
 Steps to enable driver _loading_:
