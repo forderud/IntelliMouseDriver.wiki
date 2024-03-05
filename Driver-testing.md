@@ -10,8 +10,9 @@ The `MouseMirror` driver will install itself on top of the existing "Microsoft P
 Device tree _before_ installing the drivers:  
 ![image](https://github.com/forderud/IntelliMouseDriver/assets/2671400/1c30be44-48c8-4ade-9d99-ec987fa6450f)
 
-Device tree _after_ installing both drivers:  
+Device tree _after_ installing the drivers:  
 ![image](https://github.com/forderud/IntelliMouseDriver/assets/2671400/b77e7a32-a326-48ea-b39f-b9689e214e07)
+![image](https://github.com/forderud/IntelliMouseDriver/assets/2671400/1e2af582-acf2-44ff-8d95-d08856c203b3)
 
 ## Target computer configuration
 Steps to enable driver _loading_:
