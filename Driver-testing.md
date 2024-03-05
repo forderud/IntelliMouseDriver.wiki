@@ -1,7 +1,7 @@
 ### Prerequisites
 * Install [Visual Studio](https://visualstudio.microsoft.com/).
 * Install [Windows Driver Kit (WDK)](https://learn.microsoft.com/en-us/windows-hardware/drivers/download-the-wdk).
-* Download or build the drivers, so that you have `MouseMirror`.sys/inf and `TailLight`.sys/inf available.
+* Download or build the drivers, so that you have `MouseMirror`.sys/inf, `TailLight`.sys/inf and `VirtualMouse`.sys/inf available.
 
 Drivers should be **tested on a _separate_ computer**, since malfunctioning drivers might crash the system. Driver debugging furthermore require running the debugger on a separate computer, since breaking execution will freeze the tested computer.
 
