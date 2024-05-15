@@ -21,10 +21,13 @@ Steps to enable driver _loading_:
 
 ### Steps to enable driver _debugging_ (optional)
 * Enable kernel debugging: `bcdedit /debug on`
-* Either: Configuration of [KDNET network kernel debugging](https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/setting-up-a-network-debugging-connection-automatically) with a network cable if you have a supported NIC.
-* Or: Configuration of [kernel-mode debugging over a USB 3.0 cable](https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/setting-up-a-usb-3-0-debug-cable-connection) with a [USB 3 A/A crossover cable](https://www.datapro.net/products/usb-3-0-super-speed-a-a-debugging-cable.html):
-  - `bcdedit /dbgsettings usb targetname:KernelUSBConn`
-  - From the host computer, connect with the WinDbg over USB to the `KernelUSBConn` target.
+* Debugging alternatives:
+  1. Either: Configuration of [KDNET network kernel debugging](https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/setting-up-a-network-debugging-connection-automatically) with a network cable if you have a supported NIC.
+  2. Configuration of [kernel-mode debugging over a USB 3.0 cable](https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/setting-up-a-usb-3-0-debug-cable-connection) with a [USB 3 A/A crossover cable](https://www.datapro.net/products/usb-3-0-super-speed-a-a-debugging-cable.html):
+      * `bcdedit /dbgsettings usb targetname:KernelUSBConn`
+      * From the host computer, connect with the WinDbg over USB to the `KernelUSBConn` target.
+  3. Local kernel debugging with WinDbg
+      * Use **lkd>** `!dbgprint` command to print the debug buffer content.
 * Restart the target computer.
 * Reconnect to the target computer using WinDbg.
 * Break execution and send the following command to enable display of debug messages: **kd>** `ed nt!Kd_DEFAULT_Mask 0xff`
