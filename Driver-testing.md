@@ -47,6 +47,9 @@ Steps to enable driver _loading_:
 * Run `UNINSTALL_*.bat` from an admin command-prompt.
 * It's also possible to uninstall the driver manually from "Device Manager".
 
+Installed drivers can be viewed with `msinfo32.exe`:  
+![image](https://github.com/user-attachments/assets/94c4b4b1-7d1d-4f81-9fe1-12badab9dd0e)
+
 ### Driver testing (VirtualMouse)
 Start `MouseMove.exe` and use the keyboard arrow keys to request the virtual mouse device to generate mouse cursor move events.
 
