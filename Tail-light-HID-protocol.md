@@ -58,12 +58,12 @@ PATH:\\?\hid#vid_045e&pid_082a&mi_01&col05#7&655e630&0&0004#{4d1e55b2-f16f-11cf-
 0x75, 0x08,        //   Report Size (8)
 0x95, 0x48,        //   Report Count (72)
 0xB1, 0x02,        //   Feature (Data,Var,Abs,No Wrap,Linear,Preferred State,No Null Position,Non-volatile)
-0xC1, 0x00,        // End Collection
 
+0xC1, 0x00,        // End Collection
 // 65 bytes
 ```
 
-As you can see above, Report ID 36 consist of 72 bytes with values 0-255. This unfortunately says nothing on how to interpret these bytes.
+As you can see above, the device exposes 2 INPUT reports and 1 FEATURE report. Report ID 36 consist of 72 bytes with values 0-255. This unfortunately says nothing on how to interpret these bytes.
 
 ## How to reverse-engineer the protocol
 It's possible to reverse-engineer the IntelliMouse USB HID protocol by installing [USBPcap](https://desowin.org/usbpcap/) and [Wireshark](https://www.wireshark.org/).
