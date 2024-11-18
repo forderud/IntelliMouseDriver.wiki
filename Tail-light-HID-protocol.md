@@ -20,7 +20,11 @@ Observed set feature-report packages of unknown type:
 * ...
 
 ## HID report descriptor
+Approximate HID report descriptor for Pro IntelliMouse, obtained using [win-hid-dump](https://github.com/todbot/win-hid-dump)
 ```
+045E:082A: Microsoft - HID KEYBOARD DEVICE
+PATH:\\?\hid#vid_045e&pid_082a&mi_01&col05#7&655e630&0&0004#{4d1e55b2-f16f-11cf-88cb-001111000030}
+
 0x06, 0x07, 0xFF,  // Usage Page (Vendor Defined 0xFF07)
 0x0A, 0x12, 0x02,  // Usage (0x0212)
 0xA1, 0x01,        // Collection (Application)
