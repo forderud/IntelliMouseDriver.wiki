@@ -19,6 +19,43 @@ Observed set feature-report packages of unknown type:
 * `{0x24, 0x97, 0x00, 0x00, 0x08, ..}`
 * ...
 
+## HID report descriptor
+```
+0x06, 0x07, 0xFF,  // Usage Page (Vendor Defined 0xFF07)
+0x0A, 0x12, 0x02,  // Usage (0x0212)
+0xA1, 0x01,        // Collection (Application)
+0x85, 0x27,        //   Report ID (39)
+0x09, 0x02,        //   Usage (0x02)
+0x15, 0x00,        //   Logical Minimum (0)
+0x25, 0xFF,        //   Logical Maximum (-1)
+0x35, 0x00,        //   Physical Minimum (0)
+0x45, 0x00,        //   Physical Maximum (0)
+0x65, 0x00,        //   Unit (None)
+0x55, 0x00,        //   Unit Exponent (0)
+0x75, 0x08,        //   Report Size (8)
+0x95, 0x28,        //   Report Count (40)
+0x81, 0x02,        //   Input (Data,Var,Abs,No Wrap,Linear,Preferred State,No Null Position)
+0x85, 0x04,        //   Report ID (4)
+0x09, 0x03,        //   Usage (0x03)
+0x95, 0x08,        //   Report Count (8)
+0x81, 0x02,        //   Input (Data,Var,Abs,No Wrap,Linear,Preferred State,No Null Position)
+0x25, 0x01,        //   Logical Maximum (1)
+0x45, 0x01,        //   Physical Maximum (1)
+0x75, 0x01,        //   Report Size (1)
+0x96, 0x00, 0x01,  //   Report Count (256)
+0x81, 0x03,        //   Input (Const,Var,Abs,No Wrap,Linear,Preferred State,No Null Position)
+0x85, 0x24,        //   Report ID (36)
+0x09, 0x01,        //   Usage (0x01)
+0x25, 0xFF,        //   Logical Maximum (-1)
+0x45, 0x00,        //   Physical Maximum (0)
+0x75, 0x08,        //   Report Size (8)
+0x95, 0x48,        //   Report Count (72)
+0xB1, 0x02,        //   Feature (Data,Var,Abs,No Wrap,Linear,Preferred State,No Null Position,Non-volatile)
+0xC1, 0x00,        // End Collection
+
+// 65 bytes
+```
+
 ## How to reverse-engineer the protocol
 It's possible to reverse-engineer the IntelliMouse USB HID protocol by installing [USBPcap](https://desowin.org/usbpcap/) and [Wireshark](https://www.wireshark.org/).
 
