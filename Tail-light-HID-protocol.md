@@ -28,6 +28,7 @@ PATH:\\?\hid#vid_045e&pid_082a&mi_01&col05#7&655e630&0&0004#{4d1e55b2-f16f-11cf-
 0x06, 0x07, 0xFF,  // Usage Page (Vendor Defined 0xFF07)
 0x0A, 0x12, 0x02,  // Usage (0x0212)
 0xA1, 0x01,        // Collection (Application)
+
 0x85, 0x27,        //   Report ID (39)
 0x09, 0x02,        //   Usage (0x02)
 0x15, 0x00,        //   Logical Minimum (0)
@@ -39,6 +40,7 @@ PATH:\\?\hid#vid_045e&pid_082a&mi_01&col05#7&655e630&0&0004#{4d1e55b2-f16f-11cf-
 0x75, 0x08,        //   Report Size (8)
 0x95, 0x28,        //   Report Count (40)
 0x81, 0x02,        //   Input (Data,Var,Abs,No Wrap,Linear,Preferred State,No Null Position)
+
 0x85, 0x04,        //   Report ID (4)
 0x09, 0x03,        //   Usage (0x03)
 0x95, 0x08,        //   Report Count (8)
@@ -48,6 +50,7 @@ PATH:\\?\hid#vid_045e&pid_082a&mi_01&col05#7&655e630&0&0004#{4d1e55b2-f16f-11cf-
 0x75, 0x01,        //   Report Size (1)
 0x96, 0x00, 0x01,  //   Report Count (256)
 0x81, 0x03,        //   Input (Const,Var,Abs,No Wrap,Linear,Preferred State,No Null Position)
+
 0x85, 0x24,        //   Report ID (36)
 0x09, 0x01,        //   Usage (0x01)
 0x25, 0xFF,        //   Logical Maximum (-1)
