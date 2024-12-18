@@ -51,16 +51,15 @@ int HID_::SendReport(uint16_t id, const void* data, int len)
 ```
 `HID_TX` is the endpoint used for HID `Interrupt In`.
 
-## Open-source reference implementations
-Arduino implementations:
+Underlying Arduino implementations:
 * [int USB_Send(u8 ep, const void* d, int len)](https://github.com/arduino/ArduinoCore-avr/blob/master/cores/arduino/USBCore.cpp#L268)
 * [int USB_SendControl(u8 flags, const void* d, int len)](https://github.com/arduino/ArduinoCore-avr/blob/master/cores/arduino/USBCore.cpp#L426)
 
-Teensy cores:
+Teensy core imp. (for comparison):
 * [void usb_transmit(int endpoint_number, transfer_t *transfer)](https://github.com/PaulStoffregen/cores/blob/master/teensy4/usb.c#L1070)
 * [usb.c "GET FEATURE"](https://github.com/PaulStoffregen/cores/blob/master/teensy4/usb.c#L654)
 
 
-## Endianness cheat table
+### Endianness cheat table
 ![image](https://github.com/user-attachments/assets/75594041-2451-40d0-8d9a-7a5dc671a6e4)
 
