@@ -31,6 +31,9 @@ String descriptors are handled separately.
 
 USB control transfers seem to be done through endpoint 0.
 
+Underlying Arduino [int USB_SendControl(u8 flags, const void* d, int len)](https://github.com/arduino/ArduinoCore-avr/blob/master/cores/arduino/USBCore.cpp#L426) impl.
+
+
 ### HID input reports
 HIDPowerDevice [SendReport](https://github.com/abratchik/HIDPowerDevice/blob/master/src/HID/HID.cpp#L169) impl:
 ```
@@ -47,9 +50,7 @@ int HID_::SendReport(uint16_t id, const void* data, int len)
 ```
 `HID_TX` is the endpoint used for HID `Interrupt In`.
 
-Underlying Arduino implementations:
-* [int USB_Send(u8 ep, const void* d, int len)](https://github.com/arduino/ArduinoCore-avr/blob/master/cores/arduino/USBCore.cpp#L268)
-* [int USB_SendControl(u8 flags, const void* d, int len)](https://github.com/arduino/ArduinoCore-avr/blob/master/cores/arduino/USBCore.cpp#L426)
+Underlying Arduino [int USB_Send(u8 ep, const void* d, int len)](https://github.com/arduino/ArduinoCore-avr/blob/master/cores/arduino/USBCore.cpp#L268) impl.
 
 Teensy core imp. (for comparison):
 * [void usb_transmit(int endpoint_number, transfer_t *transfer)](https://github.com/PaulStoffregen/cores/blob/master/teensy4/usb.c#L1070)
