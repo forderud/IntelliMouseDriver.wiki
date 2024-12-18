@@ -34,6 +34,8 @@ USB control transfers seem to be done through endpoint 0.
 ### HID input reports
 HIDPowerDevice [SendReport](https://github.com/abratchik/HIDPowerDevice/blob/master/src/HID/HID.cpp#L169) impl:
 ```
+#define TRANSFER_RELEASE	0x40
+
 int HID_::SendReport(uint16_t id, const void* data, int len)
 {
     auto ret = USB_Send(HID_TX, &id, 1);
