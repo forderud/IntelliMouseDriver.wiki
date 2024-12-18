@@ -1,5 +1,5 @@
 ## HID spec
-From https://www.usb.org/hid that links to https://www.usb.org/sites/default/files/hid1_11.pdf  
+From https://www.usb.org/hid that links to [Device Class Definition for Human Interface Devices (HID)](https://www.usb.org/sites/default/files/hid1_11.pdf):  
 ![image](https://github.com/user-attachments/assets/7ee44324-ba19-4231-9799-e774f8d4a5a9)  
 ![image](https://github.com/user-attachments/assets/e122b41c-393f-4349-84f3-15bcc0905c78)
 
