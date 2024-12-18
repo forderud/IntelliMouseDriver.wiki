@@ -11,33 +11,34 @@ From `usb_20.pdf` in https://www.usb.org/document-library/usb-20-specification
 
 ## Sample HID implementation
 ### HID feature report
-Respond to [GET FEATURE](https://github.com/abratchik/HIDPowerDevice/blob/master/src/HID/HID.cpp#L199) requests:
+HIDPowerDevice [GET FEATURE](https://github.com/abratchik/HIDPowerDevice/blob/master/src/HID/HID.cpp#L199) request handling:
 ```
-    if (pluggedInterface != setup.wIndex)
-        return false; // incorrect interface
+if (pluggedInterface != setup.wIndex)
+    return false; // incorrect interface
 
-    if (setup.bmRequestType == (REQUEST_DEVICETOHOST | REQUEST_CLASS | REQUEST_INTERFACE)) { // 0x80|0x20|0x01 =0xA1
-        if (setup.bRequest == HID_GET_REPORT) { // 0x01
-            if(setup.wValueH == HID_REPORT_TYPE_FEATURE) { // 3
-                HIDReport* current = GetFeature(setup.wValueL);
-                if(current){
-                    if(USB_SendControl(0, &(current->id), 1)>0 &&
-                       USB_SendControl(0, current->data, current->length)>0)
-                        return true;
-                }
-
-                return false;
+if (setup.bmRequestType == (REQUEST_DEVICETOHOST | REQUEST_CLASS | REQUEST_INTERFACE)) { // 0x80|0x20|0x01 =0xA1
+    if (setup.bRequest == HID_GET_REPORT) { // 0x01
+        if(setup.wValueH == HID_REPORT_TYPE_FEATURE) { // 3
+            HIDReport* current = GetFeature(setup.wValueL);
+            if(current){
+                if(USB_SendControl(0, &(current->id), 1)>0 &&
+                   USB_SendControl(0, current->data, current->length)>0)
+                    return true;
             }
-            return true;
+
+            return false;
         }
-        // ...
+        return true;
     }
+    // ...
+}
 ```
 String descriptors are handled separately.
 
 USB control transfers seem to be done through endpoint 0.
 
 ### HID input reports
+HIDPowerDevice [SendReport](https://github.com/abratchik/HIDPowerDevice/blob/master/src/HID/HID.cpp#L169) impl:
 ```
 int HID_::SendReport(uint16_t id, const void* data, int len)
 {
