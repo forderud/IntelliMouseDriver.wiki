@@ -11,7 +11,7 @@ From `usb_20.pdf` in https://www.usb.org/document-library/usb-20-specification
 
 ## Sample HID implementation
 ### HID feature report
-When connecting the device:
+Respond to [GET FEATURE](https://github.com/abratchik/HIDPowerDevice/blob/master/src/HID/HID.cpp#L199) requests:
 ```
     if (pluggedInterface != setup.wIndex)
         return false; // incorrect interface
