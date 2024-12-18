@@ -9,3 +9,57 @@ From `usb_20.pdf` in https://www.usb.org/document-library/usb-20-specification
 ![image](https://github.com/user-attachments/assets/a378a584-a528-4d29-aaab-7d9c30d51e09)  
 ![image](https://github.com/user-attachments/assets/5d19d74b-b0c4-4823-8377-30f6d6c719c3)
 
+## Sample HID implementation
+### HID feature report
+When connecting the device:
+```
+    if (pluggedInterface != setup.wIndex)
+        return false; // incorrect interface
+
+    if (setup.bmRequestType == (REQUEST_DEVICETOHOST | REQUEST_CLASS | REQUEST_INTERFACE)) { // 0x80|0x20|0x01 =0xA1
+        if (setup.bRequest == HID_GET_REPORT) { // 0x01
+            if(setup.wValueH == HID_REPORT_TYPE_FEATURE) { // 3
+                HIDReport* current = GetFeature(setup.wValueL);
+                if(current){
+                    if(USB_SendControl(0, &(current->id), 1)>0 &&
+                       USB_SendControl(0, current->data, current->length)>0)
+                        return true;
+                }
+
+                return false;
+            }
+            return true;
+        }
+        // ...
+    }
+```
+String descriptors are handled separately.
+
+USB control transfers seem to be done through endpoint 0.
+
+### HID input reports
+```
+int HID_::SendReport(uint16_t id, const void* data, int len)
+{
+    auto ret = USB_Send(HID_TX, &id, 1);
+    if (ret < 0) return ret;
+    auto ret2 = USB_Send(HID_TX | TRANSFER_RELEASE, data, len);
+    if (ret2 < 0) return ret2;
+    return ret + ret2;
+}
+```
+`HID_TX` is the endpoint used for HID `Interrupt In`.
+
+## Open-source reference implementations
+Arduino implementations:
+* [int USB_Send(u8 ep, const void* d, int len)](https://github.com/arduino/ArduinoCore-avr/blob/master/cores/arduino/USBCore.cpp#L268)
+* [int USB_SendControl(u8 flags, const void* d, int len)](https://github.com/arduino/ArduinoCore-avr/blob/master/cores/arduino/USBCore.cpp#L426)
+
+Teensy cores:
+* [void usb_transmit(int endpoint_number, transfer_t *transfer)](https://github.com/PaulStoffregen/cores/blob/master/teensy4/usb.c#L1070)
+* [usb.c "GET FEATURE"](https://github.com/PaulStoffregen/cores/blob/master/teensy4/usb.c#L654)
+
+
+## Endianness cheat table
+![image](https://github.com/user-attachments/assets/75594041-2451-40d0-8d9a-7a5dc671a6e4)
+
