@@ -60,6 +60,7 @@ From `usb_20.pdf` in [USB 2.0 Specification](https://www.usb.org/document-librar
 ![image](https://github.com/user-attachments/assets/61959b43-bd6e-4757-a12c-b4c00247f948)  
 ![image](https://github.com/user-attachments/assets/a378a584-a528-4d29-aaab-7d9c30d51e09)  
 ![image](https://github.com/user-attachments/assets/5d19d74b-b0c4-4823-8377-30f6d6c719c3)
+![image](https://github.com/user-attachments/assets/ed148136-dcd3-4b9d-859b-3fc10979c352)
 
 ## Endianness cheat table
 ![image](https://github.com/user-attachments/assets/75594041-2451-40d0-8d9a-7a5dc671a6e4)
