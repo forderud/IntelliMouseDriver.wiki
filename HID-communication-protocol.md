@@ -10,7 +10,7 @@ HIDPowerDevice [GET FEATURE](https://github.com/abratchik/HIDPowerDevice/blob/ma
 if (pluggedInterface != setup.wIndex)
     return false; // incorrect interface
 
-if (setup.bmRequestType == (REQUEST_DEVICETOHOST | REQUEST_CLASS | REQUEST_INTERFACE)) { // 0x80|0x20|0x01 =0xA1
+if (setup.bmRequestType == (REQUEST_DEVICETOHOST | REQUEST_CLASS | REQUEST_INTERFACE)) { // 0x80|0x20|0x01 =0xA1 (0b1010 0001)
     if (setup.bRequest == HID_GET_REPORT) { // 0x01
         if(setup.wValueH == HID_REPORT_TYPE_FEATURE) { // 3
             HIDReport* current = GetFeature(setup.wValueL);
