@@ -28,3 +28,6 @@ Vendors still **need to develop custom drivers for custom HW** devices that does
 | Device firmware needs to be updated | Add firmware update logic to [`EvtDevicePrepareHardware`](https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/wdfdevice/nc-wdfdevice-evt_wdf_device_prepare_hardware) or [`EvtDeviceD0Entry`](https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/wdfdevice/nc-wdfdevice-evt_wdf_device_d0_entry), depending if the firmware is persistent or not. | |
 | Device is not inherently safe and can be damaged or cause harm if exposed to deliberate SW attacks | Write a driver to intercept and filter device communication to prevent harmful command from reaching the device | This repo |
 | Unable to test without HW connected | Develop a "mock" [UDE](https://learn.microsoft.com/en-us/windows-hardware/drivers/usbcon/developing-windows-drivers-for-emulated-usb-host-controllers-and-devices) driver for emulating the custom HW device, so that a subset of the functionality can be tested without HW connected. | This repo |
+
+## External resources
+* https://github.com/forderud/HidBattery/wiki/HID-communication-protocol
