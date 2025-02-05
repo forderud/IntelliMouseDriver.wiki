@@ -30,7 +30,10 @@ Steps to enable driver _loading_:
       * Use **lkd>** `!dbgprint` command to print the debug buffer content.
 * Restart the target computer.
 * Reconnect to the target computer using WinDbg.
-* Break execution and send the following command to enable display of debug messages: **kd>** `ed nt!Kd_DEFAULT_Mask 0xff`
+* Break execution and send the following command to enable display of debug messages: **kd>**
+```
+ed nt!Kd_DEFAULT_Mask 0xff
+```
 
 ### Driver Verifier (optional)
 [Driver verifier](https://learn.microsoft.com/en-us/windows-hardware/drivers/devtest/driver-verifier) is an in-built Widows feature that monitors kernel-mode drivers to detect illegal function calls or actions that might corrupt the system. It can be enabled with the following commands:
