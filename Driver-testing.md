@@ -30,9 +30,19 @@ Steps to enable driver _loading_:
       * Use **lkd>** `!dbgprint` command to print the debug buffer content.
 * Restart the target computer.
 * Reconnect to the target computer using WinDbg.
-* Break execution and send the following command to enable display of debug messages: **kd>**
+
+### Enable driver debug logging
+Either, break WinDBG execution and send the following command to enable display of debug messages: **kd>**
 ```
 ed nt!Kd_IHVDRIVER_Mask 0xff
+```
+
+Or, merge the following `IHVDRIVER-debugging.reg` file on the target machine:
+```
+Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Session Manager\Debug Print Filter]
+"IHVDRIVER"=dword:ffffffff
 ```
 
 ### Driver Verifier (optional)
