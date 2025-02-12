@@ -8,11 +8,14 @@ Drivers should be **tested on a _separate_ computer**, since malfunctioning driv
 The `MouseMirror` driver will install itself on top of the existing "Microsoft Pro Intellimouse ..." device with HWID `HID\VID_045E&PID_082A&MI_00&Col01` (can be modified to fit other mouse models). The `TailLight` driver will install itself on top of the existing "HID-compliant vendor-defined device" device with HWID `HID\VID_045E&PID_082A&MI_01&Col05`.
 
 Device tree _before_ installing the drivers:  
-![image](https://github.com/forderud/IntelliMouseDriver/assets/2671400/1c30be44-48c8-4ade-9d99-ec987fa6450f)
+![image](https://github.com/forderud/IntelliMouseDriver/assets/2671400/1c30be44-48c8-4ade-9d99-ec987fa6450f)  
 
 Device tree _after_ installing the drivers:  
-![image](https://github.com/forderud/IntelliMouseDriver/assets/2671400/b77e7a32-a326-48ea-b39f-b9689e214e07)
-![image](https://github.com/forderud/IntelliMouseDriver/assets/2671400/1db2a370-4bfb-404f-95c3-07ee69a0d87d)
+![image](https://github.com/forderud/IntelliMouseDriver/assets/2671400/b77e7a32-a326-48ea-b39f-b9689e214e07)  
+![image](https://github.com/forderud/IntelliMouseDriver/assets/2671400/1db2a370-4bfb-404f-95c3-07ee69a0d87d)  
+
+**Device Stack** for the TailLight filter driver:  
+![image](https://github.com/user-attachments/assets/5cbaf8fc-6339-4bd7-9dfb-b80633df33f8)
 
 ## Target computer configuration
 Steps to enable driver _loading_:
