@@ -103,6 +103,10 @@ Observe that the tail-light instead becomes `red` and the following error is add
 Open WinDBG and add the folder with the driver PDB symbols:  
 ![image](https://github.com/user-attachments/assets/8eac2afd-1b3c-445d-8748-119aef4813dc)
 
+Connect to the kernel and select "break on connection" to make the debugger break when the driver is loaded:  
+![image](https://github.com/user-attachments/assets/f6a6823d-b29b-4fe6-aa20-83fe8ae7868d)  
+This will enable early placement of breakpoints.
+
 Then, open driver source file(s) and right click to insert breakpoints:  
 ![image](https://github.com/user-attachments/assets/09552b16-fa3f-4773-bd9f-5127a36e2260)
 
