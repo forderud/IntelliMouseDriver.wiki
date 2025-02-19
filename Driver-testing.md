@@ -99,3 +99,8 @@ Observe that the tail-light instead becomes `red` and the following error is add
 ![EventViewer](https://github.com/forderud/IntelliMouseDriver/assets/2671400/ba2bc6ce-e9be-43ec-a3ed-0570220fff86)
 ![image](https://github.com/forderud/IntelliMouseDriver/assets/2671400/63c1c562-5e48-4b7d-9a18-4c3b96e3c444)
 
+## Driver debugging
+Open WinDBG and add the folder with the driver PDB symbols:  
+![image](https://github.com/user-attachments/assets/8eac2afd-1b3c-445d-8748-119aef4813dc)
+
+Then, open driver source file(s)... 
