@@ -106,7 +106,7 @@ Open WinDBG and add the folder with the driver PDB symbols:
 Then, open driver source file(s) and right click to insert breakpoints:  
 ![image](https://github.com/user-attachments/assets/09552b16-fa3f-4773-bd9f-5127a36e2260)
 
-Inspect device object:
+Inspect device object based on PDO or FDO address:
 ```
 kd> !devstack  0xFFFFBB8DA03B4060
   !DevObj           !DrvObj            !DevExt           ObjectName
@@ -115,4 +115,16 @@ kd> !devstack  0xFFFFBB8DA03B4060
 !DevNode ffffbb8da0371c80 :
   DeviceInst is "HID\VID_2341&PID_8037&MI_02\7&12501c9d&0&0000"
   ServiceName is "TailLight"
+```
+
+```
+ kd> !devobj ffffbb8d9eec38d0
+Device object (ffffbb8d9eec38d0) is for:
+  \Driver\TailLight DriverObject ffffbb8d9f1dde30
+Current Irp 00000000 RefCount 0 Type 00000022 Flags 00002004
+SecurityDescriptor ffff818f809d72e0 DevExt ffffbb8d9e89e5b0 DevObjExt ffffbb8d9eec3a48 
+ExtensionFlags (0000000000)  
+Characteristics (0x00000100)  FILE_DEVICE_SECURE_OPEN
+AttachedTo (Lower) ffffbb8da03b4060 \Driver\HidUsb
+Device queue is not busy.
 ```
