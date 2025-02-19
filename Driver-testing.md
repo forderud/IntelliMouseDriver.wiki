@@ -132,3 +132,30 @@ Characteristics (0x00000100)  FILE_DEVICE_SECURE_OPEN
 AttachedTo (Lower) ffffbb8da03b4060 \Driver\HidUsb
 Device queue is not busy.
 ```
+
+Display information about a WDF IO target (FDO or PDO):
+```
+kd> !wdfiotarget 0x000044725fc0bd38
+Treating handle as a KMDF handle!
+
+WDFIOTARGET 000044725fc0bd38
+=========================
+!wdfdevice 0x0000447261437ca8
+Target Device: !devobj  0xffffbb8da02bba50
+Target PDO: !devobj  0xffffbb8da07a14b0
+
+Type: Remote target
+State:  WdfIoTargetStarted
+
+Requests pending: 0
+
+Requests sent: 0
+
+Requests sent with ignore-target-state: 0
+
+
+Target name:  \Device\00000038
+Target FileObject: dt nt!_FILE_OBJECT  0xffffbb8da2002340
+WDF file !handle  0xffffffff80001cc8. Search for 'Object: xxxx Type: File', run '!fileobj xxxx'
+Open type:  WdfIoTargetOpenByName
+```
