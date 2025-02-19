@@ -105,3 +105,14 @@ Open WinDBG and add the folder with the driver PDB symbols:
 
 Then, open driver source file(s) and right click to insert breakpoints:  
 ![image](https://github.com/user-attachments/assets/09552b16-fa3f-4773-bd9f-5127a36e2260)
+
+Inspect device object:
+```
+kd> !devstack  0xFFFFBB8DA03B4060
+  !DevObj           !DrvObj            !DevExt           ObjectName
+  ffffbb8d9eec38d0  \Driver\TailLight  ffffbb8d9e89e5b0  
+> ffffbb8da03b4060  \Driver\HidUsb     ffffbb8da03b41b0  00000034
+!DevNode ffffbb8da0371c80 :
+  DeviceInst is "HID\VID_2341&PID_8037&MI_02\7&12501c9d&0&0000"
+  ServiceName is "TailLight"
+```
