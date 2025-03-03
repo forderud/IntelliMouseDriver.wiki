@@ -161,7 +161,4 @@ Open type:  WdfIoTargetOpenByName
 ```
 
 ### Leak detection
-Connect WinDBG to the kernel, "Break" execution and run this command to list memory allocations:
-```
-!poolused 4
-```
+Connect WinDBG to the kernel, "Break" execution and run `!poolused 4 <TAG>` to list all memory allocations for the driver with pool tag `<TAG>` (example: `!poolused 4 TaLi`).
