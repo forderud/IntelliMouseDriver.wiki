@@ -159,3 +159,9 @@ Target FileObject: dt nt!_FILE_OBJECT  0xffffbb8da2002340
 WDF file !handle  0xffffffff80001cc8. Search for 'Object: xxxx Type: File', run '!fileobj xxxx'
 Open type:  WdfIoTargetOpenByName
 ```
+
+### Leak detection
+Connect WinDBG to the kernel, "Break" execution and run this command to list memory allocations:
+```
+!poolused 4
+```
