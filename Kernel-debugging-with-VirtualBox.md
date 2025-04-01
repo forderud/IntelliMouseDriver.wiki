@@ -27,6 +27,7 @@ set PATH=%PATH%;C:\Program Files\Oracle\VirtualBox
 
 VBoxManage snapshot %VM_NAME% restore "Some snapshot"
 VBoxManage.exe modifynvram  %VM_NAME% secureboot --disable
+VBoxManage.exe startvm %VM_NAME%
 ```
 
 
