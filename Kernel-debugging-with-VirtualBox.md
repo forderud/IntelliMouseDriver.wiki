@@ -4,7 +4,7 @@ Retrieved from https://www.virtualbox.org/manual/topics/AdvancedTopics.html
 ## Configure VM while being powered off
 From a regular command prompt:
 ```
-set VM_NAME=Win10_22H2
+set VM_NAME=Win11
 set PATH=%PATH%;C:\Program Files\Oracle\VirtualBox
 
 VBoxManage.exe showvminfo %VM_NAME%
@@ -18,6 +18,17 @@ You can also disable "Secure Boot" from the VirtualBox GUI:
 **WARNING**: Secure boot changes appear to be reset when restoring VM state. I've registered [How to persistently disable secure boot?](https://forums.virtualbox.org/viewtopic.php?t=113448&sid=655dcfca43ccb156c986abd804f80d35) on the issue.
 
 Then reboot.
+
+### Restore a snapshot and disable secure boot
+Script for automating snapshot restore & secure boot disabling:
+```
+set VM_NAME=Win11
+set PATH=%PATH%;C:\Program Files\Oracle\VirtualBox
+
+VBoxManage snapshot %VM_NAME% restore "Some snapshot"
+VBoxManage.exe modifynvram  %VM_NAME% secureboot --disable
+```
+
 
 ## VM configuration while running
 From an admin command prompt within the VM:
