@@ -19,8 +19,8 @@ You can also disable "Secure Boot" from the VirtualBox GUI:
 
 Then reboot.
 
-### Restore a snapshot and disable secure boot
-Script for automating snapshot restore & secure boot disabling:
+### Restore a snapshot, disable secure boot & start
+Script for automating snapshot restore, disable secure boot & VM start:
 ```
 set VM_NAME=Win11
 set PATH=%PATH%;C:\Program Files\Oracle\VirtualBox
