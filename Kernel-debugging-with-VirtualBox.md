@@ -14,6 +14,7 @@ VBoxManage.exe modifyvm %VM_NAME% --paravirt-debug "enabled=1"
 You'll also need to disable "Secure Boot" in the VM:  
 ![image](https://github.com/user-attachments/assets/e333911f-dff3-4292-bdf5-6d0fc04f29e4)
 
+NOTICE: There seem to be a problem with secure boot changes not being persistent when restoring VM state.
 
 Then reboot.
 
