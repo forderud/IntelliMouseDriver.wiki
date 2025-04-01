@@ -25,11 +25,13 @@ Steps to enable driver _loading_:
 ### Steps to enable driver _debugging_ (optional)
 * Enable kernel debugging: `bcdedit /debug on`
 * Debugging alternatives:
-  1. Either: Configuration of [KDNET network kernel debugging](https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/setting-up-a-network-debugging-connection-automatically) with a network cable if you have a supported NIC.
-  2. Or: Configuration of [kernel-mode debugging over a USB 3.0 cable](https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/setting-up-a-usb-3-0-debug-cable-connection) with a [USB 3 A/A crossover cable](https://www.datapro.net/products/usb-3-0-super-speed-a-a-debugging-cable.html):
+  1. Either: Configure [kernel debugging with VirtualBox](https://github.com/forderud/IntelliMouseDriver/wiki/Kernel-debugging-with-VirtualBox)
+  2. Or: Configure [kernel debugging with Hyper-V](https://github.com/forderud/IntelliMouseDriver/wiki/Kernel-debugging-with-Hyper%E2%80%90V)
+  3. Or: Configuration of [KDNET network kernel debugging](https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/setting-up-a-network-debugging-connection-automatically) with a network cable if you have a supported NIC.
+  4. Or: Configuration of [kernel-mode debugging over a USB 3.0 cable](https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/setting-up-a-usb-3-0-debug-cable-connection) with a [USB 3 A/A crossover cable](https://www.datapro.net/products/usb-3-0-super-speed-a-a-debugging-cable.html):
       * `bcdedit /dbgsettings usb targetname:KernelUSBConn`
       * From the host computer, connect with the WinDbg over USB to the `KernelUSBConn` target.
-  3. Or: Local kernel debugging with WinDbg
+  5. Or: Local kernel debugging with WinDbg
       * Use **lkd>** `!dbgprint` command to print the debug buffer content.
 * Restart the target computer.
 * Reconnect to the target computer using WinDbg.
