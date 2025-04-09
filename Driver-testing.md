@@ -50,6 +50,11 @@ Windows Registry Editor Version 5.00
 "IHVDRIVER"=dword:ffffffff
 ```
 
+`KdPrint` log messages can similarly be enabled with: **kd>**
+```
+ed nt!Kd_DEFAULT_Mask 0xff
+```
+
 ### Driver Verifier (optional)
 [Driver verifier](https://learn.microsoft.com/en-us/windows-hardware/drivers/devtest/driver-verifier) is an in-built Widows feature that monitors kernel-mode drivers to detect illegal function calls or actions that might corrupt the system. It can be enabled with the following commands:
 1. Run `verifier.exe` from an admin command-prompt.
