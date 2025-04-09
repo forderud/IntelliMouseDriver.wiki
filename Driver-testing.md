@@ -37,7 +37,7 @@ Steps to enable driver _loading_:
 * Reconnect to the target computer using WinDbg.
 
 ### Enable driver debug logging
-Either, break WinDBG execution and send the following command to enable display of debug messages: **kd>**
+Either, break WinDBG execution and send the following command to enable display of `DPFLTR_IHVDRIVER_ID` debug messages: **kd>**
 ```
 ed nt!Kd_IHVDRIVER_Mask 0xffffffff
 ```
