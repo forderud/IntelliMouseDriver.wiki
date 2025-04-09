@@ -50,7 +50,7 @@ Windows Registry Editor Version 5.00
 "IHVDRIVER"=dword:ffffffff
 ```
 
-`KdPrint` log messages can similarly be enabled with: **kd>**
+Display of `KdPrint(())` and `DPFLTR_DEFAULT_ID` debug messages can similarly be enabled with: **kd>**
 ```
 ed nt!Kd_DEFAULT_Mask 0xff
 ```
