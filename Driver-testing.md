@@ -55,7 +55,7 @@ ed nt!Kd_DEFAULT_Mask 0xff
 1. Reboot to make the changes take effect.
 
 ### Driver installation
-The [`PnPUtil`](https://learn.microsoft.com/en-us/windows-hardware/drivers/devtest/pnputil-command-syntax) tool included in Windows can be used for manually installing drivers. Test-signed drivers furthermore requrire the signing certificate to be added to the "root" and "trustedpublisher" certificate stores in order to load.
+The [`PnPUtil`](https://learn.microsoft.com/en-us/windows-hardware/drivers/devtest/pnputil-command-syntax) tool included in Windows can be used for manually installing drivers. Test-signed drivers furthermore require the signing certificate to be added to the "root" and "trustedpublisher" certificate stores in order to load.
 
 The drivers in this repo contain batch scripts to simplify driver installation:
 * Run `INSTALL_*.bat` from an admin command-prompt to install the driver with associated certificate.
