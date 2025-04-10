@@ -2,6 +2,7 @@ This project demonstrates how to develop a filter driver with a [WMI provider](h
 
 **Pages:**
 * [[Driver testing|Driver-testing]]
+* [[TailLight testing|TailLight-testing]]
 * [[HW identification|HW-identification]]
 * [[Tail-light HID protocol|Tail-light-HID-protocol]]
 
