@@ -74,6 +74,8 @@ This will enable early placement of breakpoints.
 Then, open driver source file(s) and right click to insert breakpoints:  
 ![image](https://github.com/user-attachments/assets/09552b16-fa3f-4773-bd9f-5127a36e2260)
 
+
+### Kernel object inspection
 Inspect device object based on PDO or FDO address:
 ```
 kd> !devstack  0xFFFFBB8DA03B4060
