@@ -1,6 +1,6 @@
 This project demonstrates how to develop a filter driver with a [WMI provider](https://learn.microsoft.com/en-us/windows/win32/wmisdk/creating-wmi-providers) to expose HW diagnostics data to user-space.
 
-**Pages:**
+### Main pages
 * [[Driver testing|Driver-testing]]
 * [[TailLight testing|TailLight-testing]]
 * [[HW identification|HW-identification]]
