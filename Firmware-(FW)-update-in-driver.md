@@ -35,6 +35,8 @@
     </tbody>
 </table>
 
+Principle: **FW updates are distributed as drivers** -> No need for separate handling of FW updates.
+
 ## Documentation
 * [Update device firmware using Windows Update](https://learn.microsoft.com/en-us/windows-hardware/drivers/install/updating-device-firmware-using-windows-update): The "Firmware update driver actions" section describes the high-level process. Most of the article is also relevant if deciding to _not_ use Windows Update for driver distribution
 * [Run From Driver Store](https://learn.microsoft.com/en-us/windows-hardware/drivers/develop/run-from-driver-store): Documents that [`IoGetDriverDirectory`](https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/wdm/nf-wdm-iogetdriverdirectory) can be used to identify the driver's installation folder. Use this together with [`ZwOpenFile`](https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/wdm/nf-wdm-zwopenfile) to load firmware binaries into the driver.
