@@ -43,4 +43,4 @@ Principle: **FW updates are distributed in drivers**. It's therefore no need for
 * [`EvtDevicePrepareHardware`](https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/wdfdevice/nc-wdfdevice-evt_wdf_device_prepare_hardware) quote: "_hardware initialization operations, including loading firmware, should take place ... in the driver's EvtDeviceD0Entry function_".
 
 Note:
-* Add firmware _update_ logic to `EvtDevicePrepareHardware` or `EvtDeviceD0Entry`, depending if the firmware is stored in persistent memory or not.
+* Add firmware _update_ logic to `EvtDevicePrepareHardware` or `EvtDeviceD0Entry` callback, depending if the firmware is stored in persistent memory or not.
