@@ -2,10 +2,10 @@ This project demonstrates how to develop a filter driver with a [WMI provider](h
 
 ### Main pages
 * [[Driver testing|Driver-testing]]
-* [[TailLight testing|TailLight-testing]]
-* [[HW identification|HW-identification]]
-* [[Tail-light HID protocol|Tail-light-HID-protocol]]
 * [Firmware (FW) update in driver](./Firmware-(FW)-update-in-driver)
+* [[HW identification|HW-identification]]
+* [[TailLight testing|TailLight-testing]]
+* [[Tail-light HID protocol|Tail-light-HID-protocol]]
 
 ## Why develop drivers?
 Some benefits:
