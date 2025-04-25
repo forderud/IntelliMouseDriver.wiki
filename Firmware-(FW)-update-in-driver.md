@@ -1,4 +1,41 @@
-Documentation:
+## Firmware (FW) update methods
+<table>
+    <thead>
+        <tr>
+            <th>Method</th>
+            <th>Description</th>
+            <th>Documentation</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Included in <b>Device driver</b> (most common)</td>
+            <td><b>Driver auto-updates the FW when loaded</b> (e.g. “firmware blob” in Nvidia & AMD GPU drivers)</td>
+            <td>https://learn.microsoft.com/en-us/windows-hardware/drivers/install/updating-device-firmware-using-windows-update</td>
+        </tr>
+        <tr>
+            <td><b>UEFI UpdateCapsule</b></td>
+            <td>Limited to always-connected devices, like BIOS, chipsets etc. FW updates furthermore require a reboot. <br>
+                FW updates distributed as Windows UEFI driver.</td>
+            <td>https://learn.microsoft.com/en-us/windows-hardware/drivers/bringup/windows-uefi-firmware-update-platform</td>
+        </tr>
+        <tr>
+            <td><b>Component Firmware Update</b> (CFU)</td>
+            <td>HID protocol for FW update (supported by Windows & Linux). <br>
+                FW updates distributed as Windows CFU driver.</td>
+            <td>https://learn.microsoft.com/en-us/windows-hardware/drivers/cfu/
+                https://learn.microsoft.com/en-us/windows-hardware/drivers/cfu/cfu-inf-configuration
+                https://github.com/microsoft/CFU </td>
+        </tr>
+        <tr>
+            <td><b>Proprietary</b> solution</td>
+            <td>Command-line tool or protocol specification for updating a given device</td>
+            <td>Vendor specific</td>
+        </tr>
+    </tbody>
+</table>
+
+## Documentation
 * [Update device firmware using Windows Update](https://learn.microsoft.com/en-us/windows-hardware/drivers/install/updating-device-firmware-using-windows-update): The "Firmware update driver actions" section describes the high-level process. Most of the article is also relevant if deciding to _not_ use Windows Update for driver distribution
 * [Run From Driver Store](https://learn.microsoft.com/en-us/windows-hardware/drivers/develop/run-from-driver-store): Documents that [`IoGetDriverDirectory`](https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/wdm/nf-wdm-iogetdriverdirectory) can be used to identify the driver's installation folder. Use this together with [`ZwOpenFile`](https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/wdm/nf-wdm-zwopenfile) to load firmware binaries into the driver.
 * [`EvtDeviceD0Entry`](https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/wdfdevice/nc-wdfdevice-evt_wdf_device_d0_entry) quote: "_function must perform any operations that are needed to make the device fully operational, such as loading firmware_".
