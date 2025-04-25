@@ -1,4 +1,4 @@
-## Firmware (FW) update methods
+## Firmware (FW) update alternatives
 <table>
     <thead>
         <tr>
