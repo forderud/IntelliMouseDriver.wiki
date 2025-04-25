@@ -11,7 +11,7 @@
         <tr>
             <td>Included in <b>Device driver</b> (most common)</td>
             <td><b>Driver auto-updates the FW when loaded</b> (e.g. “firmware blob” in Nvidia & AMD GPU drivers)</td>
-            <td>https://learn.microsoft.com/en-us/windows-hardware/drivers/install/updating-device-firmware-using-windows-update</td>
+            <td><a href="https://learn.microsoft.com/en-us/windows-hardware/drivers/install/updating-device-firmware-using-windows-update">Update device firmware using Windows Update</a></td>
         </tr>
         <tr>
             <td><b>UEFI UpdateCapsule</b></td>
