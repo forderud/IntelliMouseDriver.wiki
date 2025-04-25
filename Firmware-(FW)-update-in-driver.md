@@ -17,7 +17,7 @@
             <td><b>UEFI UpdateCapsule</b></td>
             <td>Limited to always-connected devices, like BIOS, chipsets etc. FW updates furthermore require a reboot. <br>
                 FW updates distributed as Windows UEFI driver.</td>
-            <td>https://learn.microsoft.com/en-us/windows-hardware/drivers/bringup/windows-uefi-firmware-update-platform</td>
+            <td><a href="https://learn.microsoft.com/en-us/windows-hardware/drivers/bringup/windows-uefi-firmware-update-platform">Windows UEFI firmware update platform</a></td>
         </tr>
         <tr>
             <td><b>Component Firmware Update</b> (CFU)</td>
