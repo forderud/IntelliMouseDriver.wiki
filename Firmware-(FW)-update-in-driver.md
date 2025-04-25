@@ -35,7 +35,7 @@
     </tbody>
 </table>
 
-Principle: **FW updates are distributed as drivers** -> No need for separate handling of FW updates.
+Principle: **FW updates are distributed in drivers** -> No need for separate handling of FW updates.
 
 ## Useful documentation
 * [Run From Driver Store](https://learn.microsoft.com/en-us/windows-hardware/drivers/develop/run-from-driver-store): Documents that [`IoGetDriverDirectory`](https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/wdm/nf-wdm-iogetdriverdirectory) can be used to identify the driver's installation folder. Use this together with [`ZwOpenFile`](https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/wdm/nf-wdm-zwopenfile) to load the firmware file into the driver.
