@@ -39,8 +39,5 @@ Principle: **FW updates are distributed in drivers**. It's therefore no need for
 
 ## Implementation advise
 * [Run From Driver Store](https://learn.microsoft.com/en-us/windows-hardware/drivers/develop/run-from-driver-store): Use [`IoGetDriverDirectory`](https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/wdm/nf-wdm-iogetdriverdirectory) to identify the driver's installation folder. Use this together with [`ZwOpenFile`](https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/wdm/nf-wdm-zwopenfile) to load the firmware file into the driver.
-* [`EvtDeviceD0Entry`](https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/wdfdevice/nc-wdfdevice-evt_wdf_device_d0_entry) quote: "_function must perform any operations that are needed to make the device fully operational, such as loading firmware_".
 * [`EvtDevicePrepareHardware`](https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/wdfdevice/nc-wdfdevice-evt_wdf_device_prepare_hardware) quote: "_hardware initialization operations, including loading firmware, should take place ... in the driver's EvtDeviceD0Entry function_".
-
-Note:
-* Add firmware _update_ logic to `EvtDevicePrepareHardware` or `EvtDeviceD0Entry` callback, depending if the firmware is stored in persistent memory or not.
+* [`EvtDeviceD0Entry`](https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/wdfdevice/nc-wdfdevice-evt_wdf_device_d0_entry) quote: "_function must perform any operations that are needed to make the device fully operational, such as loading firmware_".
