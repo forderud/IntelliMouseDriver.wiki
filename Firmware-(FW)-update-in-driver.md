@@ -3,5 +3,5 @@ Documentation:
 * [`EvtDeviceD0Entry`](https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/wdfdevice/nc-wdfdevice-evt_wdf_device_d0_entry) quote: "_function must perform any operations that are needed to make the device fully operational, such as loading firmware_".
 * [`EvtDevicePrepareHardware`](https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/wdfdevice/nc-wdfdevice-evt_wdf_device_prepare_hardware) quote: "_hardware initialization operations, including loading firmware, should take place ... in the driver's EvtDeviceD0Entry function_".
 
-Recommendation:
-* Add firmware update logic to `EvtDevicePrepareHardware` or `EvtDeviceD0Entry`, depending if the firmware is persistent or not.
+Note:
+* Add firmware _update_ logic to `EvtDevicePrepareHardware` or `EvtDeviceD0Entry`, depending if the firmware is stored in persistent memory or not.
