@@ -23,7 +23,7 @@
             <td><b>Component Firmware Update</b> (CFU)</td>
             <td>HID protocol for FW update (supported by Windows & Linux). <br>
                 FW updates distributed as Windows CFU driver.</td>
-            <td>https://learn.microsoft.com/en-us/windows-hardware/drivers/cfu/
+            <td><a href="https://learn.microsoft.com/en-us/windows-hardware/drivers/cfu/">Component Firmware Update (CFU)</a>
                 https://learn.microsoft.com/en-us/windows-hardware/drivers/cfu/cfu-inf-configuration
                 https://github.com/microsoft/CFU </td>
         </tr>
