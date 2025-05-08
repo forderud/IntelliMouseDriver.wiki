@@ -1,0 +1,1 @@
+The driver is responsible for storing HW state (context) when entering low-power (sleep), and restoring it when resuming back to normal operation (D0).
