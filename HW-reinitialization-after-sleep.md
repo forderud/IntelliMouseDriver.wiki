@@ -1,6 +1,6 @@
 The driver is responsible for storing HW state (context) when entering low-power (sleep, D1-D3), and restoring it when resuming back to normal operation (D0).
 
-| Device Power State | Device driver expectations for [Device low-power states](https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/device-sleeping-states) |
+| Device Power State | Device driver expectation quotes from [Device low-power states](https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/device-sleeping-states) |
 |------|----------------|
 |**D1**| "**Drivers must save and restore** or reinitialize any **context lost by the hardware**. Typically, however, devices lose little context upon entering this state." |
 |**D2**| "**Device drivers must save and restore** or reinitialize any **context lost by the hardware**. A typical device loses most context when it enters D2." |
