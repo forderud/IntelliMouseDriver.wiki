@@ -48,8 +48,8 @@ Principle: **FW updates are distributed in drivers**. It's therefore no need for
 * [`EvtDeviceD0Entry`](https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/wdfdevice/nc-wdfdevice-evt_wdf_device_d0_entry) quote: "_function must perform any operations that are needed to make the device fully operational, such as loading firmware_".
 
 
-PnP callback overview for when [A User Plugs in a Device](https://learn.microsoft.com/en-us/windows-hardware/drivers/wdf/a-user-plugs-in-a-device):  
-![image](https://github.com/user-attachments/assets/170f78ef-97ea-457e-abb5-b4c42515ad2b)
+PnP [Power-Up Sequence for a Function or Filter Driver](https://learn.microsoft.com/en-us/windows-hardware/drivers/wdf/power-up-sequence-for-a-function-or-filter-driver):  
+![image](https://github.com/user-attachments/assets/ea4e80a1-8899-42ce-8f0c-9399af266e6a)
 
 
 PnP device power down sequence:  
