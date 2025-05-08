@@ -6,8 +6,8 @@ Device driver power state expectations from [Device low-power states](https://le
 * Power State **D3**: "The **device driver is solely responsible for restoring device context**, typically from the most recent working configuration."
 
 ### Relevant PnP callbacks
-* [`EvtDevicePrepareHardware`](https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/wdfdevice/nc-wdfdevice-evt_wdf_device_prepare_hardware) quote: "_hardware initialization operations ... should take place ... in the driver's EvtDeviceD0Entry function_".
 * [`EvtDeviceD0Entry`](https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/wdfdevice/nc-wdfdevice-evt_wdf_device_d0_entry) quote: "_function must perform any operations that are needed to make the device fully operational".
+* [`EvtWdfDeviceD0Exit`](https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/wdfdevice/nc-wdfdevice-evt_wdf_device_d0_exit)
 
 ### PnP callback overview
 PnP [Power-Up Sequence for a Function or Filter Driver](https://learn.microsoft.com/en-us/windows-hardware/drivers/wdf/power-up-sequence-for-a-function-or-filter-driver):  
