@@ -52,5 +52,5 @@ PnP [Power-Up Sequence for a Function or Filter Driver](https://learn.microsoft.
 ![image](https://github.com/user-attachments/assets/ea4e80a1-8899-42ce-8f0c-9399af266e6a)
 
 
-PnP device power down sequence:  
-![image](https://github.com/user-attachments/assets/0e6ec8e4-da60-46a2-a365-4d285eefdec9)
+PnP [Power-Down and Removal Sequence for a Function or Filter Driver](https://learn.microsoft.com/en-us/windows-hardware/drivers/wdf/power-down-and-removal-sequence-for-a-function-or-filter-driver):  
+![image](https://github.com/user-attachments/assets/c2fc8714-fea7-4d0c-abc8-0506f9c30d99)
