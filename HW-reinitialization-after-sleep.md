@@ -1,9 +1,9 @@
 The driver is responsible for storing HW state (context) when entering low-power (sleep), and restoring it when resuming back to normal operation (D0).
 
-Device driver power state expectations from [Device low-power states](https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/device-sleeping-states):
-* Power State **D1**: "**Drivers must save and restore** or reinitialize any **context lost by the hardware**. Typically, however, devices lose little context upon entering this state."
-* Power State **D2**: "**Device drivers must save and restore** or reinitialize any **context lost by the hardware**. A typical device loses most context when it enters D2."
-* Power State **D3**: "The **device driver is solely responsible for restoring device context**, typically from the most recent working configuration."
+Device driver expectations for [Device low-power states](https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/device-sleeping-states):
+* **D1**: "**Drivers must save and restore** or reinitialize any **context lost by the hardware**. Typically, however, devices lose little context upon entering this state."
+* **D2**: "**Device drivers must save and restore** or reinitialize any **context lost by the hardware**. A typical device loses most context when it enters D2."
+* **D3**: "The **device driver is solely responsible for restoring device context**, typically from the most recent working configuration."
 
 ### Relevant PnP callbacks
 * [`EvtDeviceD0Entry`](https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/wdfdevice/nc-wdfdevice-evt_wdf_device_d0_entry) Quote: "_function must perform any operations that are needed to make the device fully operational_."
