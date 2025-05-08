@@ -12,7 +12,7 @@ This project demonstrates how to develop a filter driver with a [WMI provider](h
 Some benefits:
 * [Bus drivers](https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/bus-drivers) **discover connected devices** and expose them to the operating system and user-space applications. They also transparently forward communication over the bus.
 * Drivers implement **power management** and ensure that that devices are powered on and off in the correct order. They also **save and restore context state for the HW when transitioning between power states**, so that user-space applications can continue as if nothing happened.
-* Drivers can provide **HW abstraction** so that user-space applications don't need to deal with HW internal details (e.g. Direct3D/DXGI, Win32_Battery interface and similar).
+* Function drivers can provide **HW abstraction** so that user-space applications don't need to deal with HW internal details (e.g. Direct3D/DXGI, Win32 battery interfaces and similar).
 * Drivers are used to automatically **upload new firmware** to devices.
 * Drivers can expose **HW diagnostics and self-test** capabilities through WMI interfaces.
 * Drivers can **work around HW bugs and limitations** so that user-space applications don't need to deal with them (e.g. thermal throttling of CPU/GPU).
