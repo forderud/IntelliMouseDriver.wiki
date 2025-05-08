@@ -37,7 +37,7 @@
 
 Principle: **FW updates are distributed in drivers**. It's therefore no need for _separate_ handling of FW updates.
 
-## implementation advise for "Included in Device driver"
+## Implementation advise for "Included in Device driver"
 
 #### [Run From Driver Store](https://learn.microsoft.com/en-us/windows-hardware/drivers/develop/run-from-driver-store)
 * Include firmware binary file(s) in driver package.
