@@ -15,7 +15,7 @@ Some benefits:
 * Function drivers can provide **HW abstraction** so that user-space applications don't need to deal with HW internal details (e.g. Direct3D/DXGI, Win32 battery interfaces and similar).
 * Drivers are used to automatically **upload new firmware** to devices.
 * Drivers can expose **HW diagnostics and self-test** capabilities through WMI interfaces.
-* Drivers can **work around HW bugs and limitations** so that user-space applications don't need to deal with them (e.g. thermal throttling of CPU/GPU).
+* Drivers may include **quirks to work around HW bugs and limitations** so that user-space applications don't need to deal with them (e.g. thermal throttling of CPU/GPU).
 
 Windows includes generic drivers for many [system-defined device classes](https://learn.microsoft.com/en-us/windows-hardware/drivers/install/system-defined-device-setup-classes-available-to-vendors), like USB controllers, batteries, mouse/keyboard, disk, network adapters, monitors and more. Vendors often don't need to develop drivers for HW devices compatible with one of the system-defined device classes.
 
