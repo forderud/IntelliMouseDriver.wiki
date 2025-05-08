@@ -6,8 +6,8 @@ Device driver expectations for [Device low-power states](https://learn.microsoft
 * **D3**: "The **device driver is solely responsible for restoring device context**, typically from the most recent working configuration."
 
 ### Relevant PnP callbacks
-* [`EvtDeviceD0Entry`](https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/wdfdevice/nc-wdfdevice-evt_wdf_device_d0_entry) Quote: "_function must perform any operations that are needed to make the device fully operational_."
-* [`EvtWdfDeviceD0Exit`](https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/wdfdevice/nc-wdfdevice-evt_wdf_device_d0_exit)
+* [`EvtDeviceD0Entry`](https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/wdfdevice/nc-wdfdevice-evt_wdf_device_d0_entry): Restore or reinitialize HW state (context). Quote: "_function must perform any operations that are needed to make the device fully operational_."
+* [`EvtWdfDeviceD0Exit`](https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/wdfdevice/nc-wdfdevice-evt_wdf_device_d0_exit): Store HW state (context) before entering sleep.
 
 ### PnP callback overview
 [Power-Up Sequence for a Function or Filter Driver](https://learn.microsoft.com/en-us/windows-hardware/drivers/wdf/power-up-sequence-for-a-function-or-filter-driver):  
