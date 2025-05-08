@@ -4,6 +4,7 @@ This project demonstrates how to develop a filter driver with a [WMI provider](h
 * [[Driver testing|Driver-testing]]
 * [Firmware update in driver](./Firmware-update-in-driver)
 * [[HW identification|HW-identification]]
+* [HW reinitialization after sleep](./HW-reinitialization-after-sleep)
 * [[TailLight testing|TailLight-testing]]
 * [[Tail-light HID protocol|Tail-light-HID-protocol]]
 
