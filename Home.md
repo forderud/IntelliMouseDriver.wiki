@@ -27,8 +27,8 @@ Vendors still **need to develop custom drivers for custom HW** devices that does
 |---------|--------------------|---------|
 | Device does not show up in "Device Manager" | Write a **[bus driver](https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/bus-drivers)** for discovery of the device. This will also ensure that the device gets a unique identifier that can be used for diagnostics. | [Toaster Sample Driver](https://github.com/microsoft/windows-driver-samples/tree/main/general/toaster/toastDrv) |
 | Device does not expose sufficient diagnostics parameters | Either extend the existing driver or write a new **[filter driver](https://learn.microsoft.com/en-us/windows-hardware/drivers/kernel/filter-drivers)** to expose the diagnostics parameters through WMI.| This repo  |
-| Device need to be reinitialized when computer resumes from sleep | [HW reinitialization after sleep](./HW-reinitialization-after-sleep) | |
-| Device firmware needs to be updated | Develop driver to handle FW update as described in [Firmware update in driver](./Firmware-update-in-driver) | |
+| Device need to be reinitialized when computer resumes from sleep | Described in [HW reinitialization after sleep](./HW-reinitialization-after-sleep) | |
+| Device firmware needs to be updated | Handle FW update as described in [Firmware update in driver](./Firmware-update-in-driver) | |
 | Device is not inherently safe and can be damaged or cause harm if exposed to deliberate SW attacks | Write a driver to intercept and filter device communication to prevent harmful command from reaching the device | This repo |
 | Unable to test without HW connected | Develop a "mock" [UDE](https://learn.microsoft.com/en-us/windows-hardware/drivers/usbcon/developing-windows-drivers-for-emulated-usb-host-controllers-and-devices) driver for emulating the custom HW device, so that a subset of the functionality can be tested without HW connected. | This repo |
 
