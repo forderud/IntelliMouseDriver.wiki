@@ -8,6 +8,7 @@ set VM_NAME=Win11
 set PATH=%PATH%;C:\Program Files\Oracle\VirtualBox
 
 VBoxManage.exe showvminfo %VM_NAME%
+:: VBoxManage.exe modifyvm %VM_NAME% --paravirt-debug ""
 VBoxManage.exe modifyvm %VM_NAME% --paravirt-debug "enabled=1"
 VBoxManage.exe modifynvram  %VM_NAME% secureboot --disable
 ```
