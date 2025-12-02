@@ -7,5 +7,5 @@ Command:
 expand <CAB FILE NAME> -F:* <DESTINATION>
 ```
 
-## Example: "Logitech - Camera - 2.3.8.4"
+## Example: "Logitech - Camera - 71.1.51.0"
 `usb\vid_046d&pid_0876&mi_00` search: https://www.catalog.update.microsoft.com/Search.aspx?q=usb%5Cvid_046d%26pid_0876%26mi_00
