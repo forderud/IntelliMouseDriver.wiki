@@ -13,3 +13,10 @@ expand <CAB FILE NAME> -F:* <DESTINATION>
 <img width="742" height="626" alt="image" src="https://github.com/user-attachments/assets/a4107374-6bd1-4964-96bb-229e3195b8f3" />
 
 <img width="642" height="526" alt="image" src="https://github.com/user-attachments/assets/661690cf-59c5-4612-b6da-5b55c8ae51e6" />
+
+
+The driver CAB file archive is signed by "Microsoft Windows Hardware Compatibility Publisher":  
+<img width="405" height="509" alt="image" src="https://github.com/user-attachments/assets/7ae1c399-e9a7-4494-bee1-972687963a34" />
+
+.. and contains the regular INF, SYS/EXE and CAT files:  
+<img width="936" height="247" alt="image" src="https://github.com/user-attachments/assets/fe980f2d-dd66-45bd-9133-4d923de3f03d" />
